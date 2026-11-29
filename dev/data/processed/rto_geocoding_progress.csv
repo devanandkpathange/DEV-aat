@@ -1,0 +1,1382 @@
+State,RTO_Code,RTO_Name,RTO_Latitude,RTO_Longitude,Matched_Address,Status
+Andaman & Nicobar Island,AN1,Port Blair DTO,11.6645348,92.7390448,"Port Blair, Port Blair Tehsil, South Andaman, Andaman and Nicobar Islands, 744101, India",LOCALITY_PROXY
+Andhra Pradesh,AP102,Hindupur RTA,13.8306127,77.492635,"Hindupuram, Hindupur Mandal, Sri Sathya Sai District, Andhra Pradesh, 515201, India",LOCALITY_PROXY
+Andhra Pradesh,AP103,Tirupati RTA,13.6316368,79.4231711,"Tirupati, Tirupati Urban Mandal, Tirupati District, Andhra Pradesh, 517501, India",LOCALITY_PROXY
+Andhra Pradesh,AP104,Badvel MVI Office,14.7433614,79.0610394,"Badvel, Badvel Mandal, YSR  Kadapa District, Andhra Pradesh, 516227, India",LOCALITY_PROXY
+Andhra Pradesh,AP105,Rajahmundry RTA,17.0050454,81.7804732,"Rajamahendravaram, Rajamahendravaram Urban Mandal, East Godavari District, Andhra Pradesh, 533101, India",LOCALITY_PROXY
+Andhra Pradesh,AP107,Narasaraopet RTA,16.2389242,80.0472879,"Narasaraopeta, Narasaraopet Mandal, Palnadu District, Andhra Pradesh, 522601, India",LOCALITY_PROXY
+Andhra Pradesh,AP113,Punganur UO,13.3237936,78.6729711,"Punganur, Nelapalli, Peddapanjani Mandal, Chittoor District, Andhra Pradesh, India",LOCALITY_PROXY
+Andhra Pradesh,AP114,Nagari MVI Office,13.3206306,79.5852938,"Nagari, Nagari Mandal, Chittoor District, Andhra Pradesh, 517590, India",LOCALITY_PROXY
+Andhra Pradesh,AP116,Gudiwada RTA,16.4346036,80.9914224,"Post Partum Unit , Gudiwada, Machilipatnam - Nuzvid - Kalluru Road, Gudivada Urban, Nagavarappadu, Gudivada, Gudivada Mandal, Krishna District, Andhra Pradesh, 521301, India",LOCALITY_PROXY
+Andhra Pradesh,AP121,Nandyal RTA,15.4736293,78.4806592,"Nandyal, Nandyal Mandal, Nandyal District, Andhra Pradesh, 518501, India",LOCALITY_PROXY
+Andhra Pradesh,AP126,Atmakur MVI Office,16.4269882,79.5017803,"Atmakur, Durgi Mandal, Palnadu District, Andhra Pradesh, 522612, India",LOCALITY_PROXY
+Andhra Pradesh,AP127,Chirala UO,15.8309139,80.3543618,"Chirala, R9J3+4F, Station road, Chirala Urban, Chirala, Chirala Mandal, Prakasam District, Andhra Pradesh, 523155, India",LOCALITY_PROXY
+Andhra Pradesh,AP130,Itchapuram MVI Office,19.0875019,83.6435038,"Itchapuram, Gummalakshmipuram Mandal, Parvathipuram Manyam District, Andhra Pradesh, India",LOCALITY_PROXY
+Andhra Pradesh,AP131,Anakapalli RTA,18.7805543,84.5171276,"Anakapalli, Vajrapukothuru Mandal, Srikakulam  District, Andhra Pradesh, 532219, India",LOCALITY_PROXY
+Andhra Pradesh,AP135,Parvathipuram RTO Office,18.783186,83.4278759,"Parvathipuram, Parvathipuram Mandal, Parvathipuram Manyam District, Andhra Pradesh, 535501, India",LOCALITY_PROXY
+Andhra Pradesh,AP137,Bhimavaram RTA,16.5427689,81.527344,"Bhimavaram, Bhimavaram Mandal, West Godavari District, Andhra Pradesh, 534201, India",LOCALITY_PROXY
+Andhra Pradesh,AP16,Vijayawada RTA,16.5191525,80.6238204,"Vijayawada, Vijayawada Urban Mandal, NTR District, Andhra Pradesh, 520001, India",LOCALITY_PROXY
+Andhra Pradesh,AP2,Anantapur RTA,14.6783221,77.6065039,"Anantapur, Anantapur Mandal, Anantapuramu District, Andhra Pradesh, 515001, India",LOCALITY_PROXY
+Andhra Pradesh,AP202,Guntakal UO,15.1630454,77.3768702,"Guntakal, Guntakal Mandal, Anantapuramu District, Andhra Pradesh, 515801, India",LOCALITY_PROXY
+Andhra Pradesh,AP141,Regional Transport Office Rampachodavaram,17.439828,81.7752354,"Rampachodavaram, Rampachodavaram Mandal, Polavaram District, Andhra Pradesh, 533288, India",LOCALITY_PROXY
+Andhra Pradesh,AP203,RTO Madanapalle,13.555824,78.5014943,"Madanapalle, Madanapalle Mandal, Annamayya, Andhra Pradesh, 517325, India",LOCALITY_PROXY
+Andhra Pradesh,AP204,Proddutur RTA,14.7490896,78.5513716,"Proddutur Urban, Proddatur, Proddatur Mandal, YSR  Kadapa District, Andhra Pradesh, India",LOCALITY_PROXY
+Andhra Pradesh,AP205,Amalapuram RTA,16.5777179,82.0032621,"Amalapuram, Amalapuram Mandal, Dr. B.R. Ambedkar Konaseema District, Andhra Pradesh, 533201, India",LOCALITY_PROXY
+Andhra Pradesh,AP207,Bapatla RTO Office,15.9052608,80.4680501,"Bapatla, Bapatla Mandal, Bapatla District, Andhra Pradesh, 522101, India",LOCALITY_PROXY
+Andhra Pradesh,AP21,Kurnool RTA,15.8309251,78.0425373,"Kurnool, Kurnool Mandal, Kurnool District, Andhra Pradesh, 518001, India",LOCALITY_PROXY
+Andhra Pradesh,AP216,RTA Machilipatnam,16.1817369,81.1348181,"Machilipatnam, Machilipatnam Mandal, Krishna District, Andhra Pradesh, 521001, India",LOCALITY_PROXY
+Andhra Pradesh,AP221,Adoni RTO,15.6261417,77.2723701,"Adoni, Adoni Mandal, Kurnool District, Andhra Pradesh, 518301, India",LOCALITY_PROXY
+Andhra Pradesh,AP226,Gudur RTA,14.1455934,79.8474512,"Gudur Urban, Guduru Mandal, Sri Potti Sri Ramulu Nellore District, Andhra Pradesh, 524101, India",LOCALITY_PROXY
+Andhra Pradesh,AP227,Kandukur MVI Office,15.213,79.9071,"Kandukur, Kandukur Mandal, Prakasam District, Andhra Pradesh, 523105, India",LOCALITY_PROXY
+Andhra Pradesh,AP230,Palakonda RTA,18.6036798,83.7559931,"Palakonda, Palakonda Mandal, Parvathipuram Manyam District, Andhra Pradesh, 532440, India",LOCALITY_PROXY
+Andhra Pradesh,AP231,Gajuwaka RTA,17.6813983,83.2130062,"Gajuwaka, Old Gajuwaka, Gajuwaka Mandal, Visakhapatnam District, Andhra Pradesh, 530026, India",LOCALITY_PROXY
+Andhra Pradesh,AP235,Salur MVI Office,18.517553,83.2050385,"Salur, Salur Mandal, Parvathipuram Manyam District, Andhra Pradesh, 535591, India",LOCALITY_PROXY
+Andhra Pradesh,AP237,Jangareddygudem RTA,17.1238205,81.2959633,"Jangareddygudem, Jangareddygudem Mandal, Eluru District, Andhra Pradesh, 534447, India",LOCALITY_PROXY
+Andhra Pradesh,AP26,Nellore RTA,14.4493717,79.9873763,"Nellore, Nellore Mandal, Sri Potti Sri Ramulu Nellore District, Andhra Pradesh, 524001, India",LOCALITY_PROXY
+Andhra Pradesh,AP27,Prakasam RTA,15.5641955,80.0066786,"Prakasam District, Andhra Pradesh, India",LOCALITY_PROXY
+Andhra Pradesh,AP3,Chittoor RTA,13.2161224,79.0972819,"Chittoor, Chittoor Mandal, Chittoor District, Andhra Pradesh, 517001, India",LOCALITY_PROXY
+Andhra Pradesh,AP30,Srikakulam RTA,18.2949307,83.8938844,"Srikakulam, Srikakulam Mandal, Srikakulam  District, Andhra Pradesh, 532001, India",LOCALITY_PROXY
+Andhra Pradesh,AP302,RTO Kadiri,14.1082305,78.161069,"Kadiri, Kadiri Mandal, Sri Sathya Sai District, Andhra Pradesh, 515591, India",LOCALITY_PROXY
+Andhra Pradesh,AP303,Palamaner MVI Office,13.1490375,78.7292763,"Palamaner Mandal, Chittoor District, Andhra Pradesh, 517408, India",LOCALITY_PROXY
+Andhra Pradesh,AP304,Pulivendula MVI Office,14.422918,78.2265949,"Pulivendula, Pulivendla Mandal, YSR  Kadapa District, Andhra Pradesh, 516390, India",LOCALITY_PROXY
+Andhra Pradesh,AP305,Unit Office Kathipudi,,,,NOT_FOUND
+Andhra Pradesh,AP307,Chilakaluripeta MVI Office,16.0909625,80.1653717,"Chilakaluripeta Urban, Chilakaluripet, Chilakaluripet Mandal, Palnadu District, Andhra Pradesh, 522616, India",LOCALITY_PROXY
+Andhra Pradesh,AP31,Vishakapatnam RTA,17.7214822,83.2900977,"Vishakapatnam Ralway Station, Gnanapuram, Visakhapatnam, Visakhapatnam Urban Mandal, Visakhapatnam District, Andhra Pradesh, 530001, India",LOCALITY_PROXY
+Andhra Pradesh,AP316,Nandigama RTA,16.7734733,80.2855279,"Nandigama, Nandigama Mandal, NTR District, Andhra Pradesh, 521185, India",LOCALITY_PROXY
+Andhra Pradesh,AP321,Atmakur-Kurnool MVI Office,,,,NOT_FOUND
+Andhra Pradesh,AP326,Kavali UO,14.9135846,79.9926902,"Kavali, Kavali Mandal, Sri Potti Sri Ramulu Nellore District, Andhra Pradesh, 524201, India",LOCALITY_PROXY
+Andhra Pradesh,AP327,Markapur UO,15.7406698,79.2698502,"Markapur, Markapur Mandal, Markapuram District, Andhra Pradesh, 523316, India",LOCALITY_PROXY
+Andhra Pradesh,AP330,Palasa MVI Office,18.7719133,84.4096945,"Palasa - Kasibugga, Palasa Mandal, Srikakulam  District, Andhra Pradesh, 532221, India",LOCALITY_PROXY
+Andhra Pradesh,AP331,Narsipatnam MVI Office,17.6711811,82.6124371,"Narsipatnam, Narsipatnam Mandal, Anakapalli District, Andhra Pradesh, 531116, India",LOCALITY_PROXY
+Andhra Pradesh,AP337,Kovvuru UO,16.9393157,82.1963678,"Kovvuru, Kakinada Rural Mandal, Kakinada District, Andhra Pradesh, 533006, India",LOCALITY_PROXY
+Andhra Pradesh,AP35,Vizianagaram RTA,18.1141255,83.4114389,"Vizianagaram, Vizianagaram Mandal, Vizianagaram District, Andhra Pradesh, 535001, India",LOCALITY_PROXY
+Andhra Pradesh,AP37,RTA Eluru,16.7104257,81.1153816,"Eluru, Eluru Mandal, Eluru District, Andhra Pradesh, 534001, India",LOCALITY_PROXY
+Andhra Pradesh,AP4,Cuddapah RTA,14.4956602,78.8349278,"Patha Cuddapah, Kadapa Mandal, YSR  Kadapa District, Andhra Pradesh, 516002, India",LOCALITY_PROXY
+Andhra Pradesh,AP402,Tadipatri UO,14.9069559,78.0097071,"Tadipatri, TadIpatri Mandal, Anantapuramu District, Andhra Pradesh, 515411, India",LOCALITY_PROXY
+Andhra Pradesh,AP403,Piler MVI Office,13.6625987,78.9280785,"Piler, NH71, Mekalavandlapalle, Pileru, Pileru Mandal, Annamayya, Andhra Pradesh, 517214, India",LOCALITY_PROXY
+Andhra Pradesh,AP404,Rajampet MVI Office,14.0590575,78.7502947,"Rayachoti-Rajampet road, Rayachotiy Urban, Raju Colony, Rayachoty, Rayachoti Mandal, Annamayya, Andhra Pradesh, 516269, India",LOCALITY_PROXY
+Andhra Pradesh,AP405,Mandapeta UO,16.8634704,81.9300945,"Mandapeta, Mandapeta Mandal, East Godavari District, Andhra Pradesh, 533308, India",LOCALITY_PROXY
+Andhra Pradesh,AP407,Macherla MVI Office,16.4764279,79.4366404,"Macherla, Macherla Mandal, Palnadu District, Andhra Pradesh, 522426, India",LOCALITY_PROXY
+Andhra Pradesh,AP41,Paderu RTA,18.0791533,82.6632234,"Paderu, Paderu Mandal, Alluri Sitharama Raju District, Andhra Pradesh, 531024, India",LOCALITY_PROXY
+Andhra Pradesh,AP416,Nuzvid UO,16.7907012,80.8476103,"Nuzvid, Nuzvid Mandal, Eluru District, Andhra Pradesh, 521201, India",LOCALITY_PROXY
+Andhra Pradesh,AP421,Dhone MVI Office,15.3969719,77.8718482,"Dhone, Dhone Mandal, Nandyal District, Andhra Pradesh, 518222, India",LOCALITY_PROXY
+Andhra Pradesh,AP426,Sullurpet UO,,,,NOT_FOUND
+Andhra Pradesh,AP305,Unit Office Kathipudi,,,,NOT_FOUND
+Andhra Pradesh,AP321,Atmakur-Kurnool MVI Office,,,,NOT_FOUND
+Andhra Pradesh,AP426,Sullurpet UO,,,,NOT_FOUND
+Andhra Pradesh,AP427,Darsi UO,15.7694505,79.6776541,"Darsi, Darsi Mandal, Prakasam District, Andhra Pradesh, 523247, India",LOCALITY_PROXY
+Andhra Pradesh,AP430,Tekkali MVI Office,18.6084345,84.2310948,"Tekkali, Tekkali Mandal, Srikakulam  District, Andhra Pradesh, 532201, India",LOCALITY_PROXY
+Andhra Pradesh,AP437,Tadepalli Gudem UO,,,,NOT_FOUND
+Andhra Pradesh,AP5,RTA Kakinada,16.9437385,82.2350607,"Kakinada, Kakinada Urban Mandal, Kakinada District, Andhra Pradesh, 533001, India",LOCALITY_PROXY
+Andhra Pradesh,AP502,Unit Office Rayadurg,,,,NOT_FOUND
+Andhra Pradesh,AP503,Puttur MVI Office,13.4381418,79.5522138,"Puttur, Puttur Mandal, Tirupati District, Andhra Pradesh, 517583, India",LOCALITY_PROXY
+Andhra Pradesh,AP504,Rayachoti MVI Office,15.9046534,77.6199009,"Rayachoti, Nandavaram Mandal, Kurnool District, Andhra Pradesh, India",LOCALITY_PROXY
+Andhra Pradesh,AP505,Peddapuram MVI Office,17.0756736,82.1433164,"Peddapuram, Peddapuram Mandal, Kakinada District, Andhra Pradesh, 533437, India",LOCALITY_PROXY
+Andhra Pradesh,AP507,Mangalagiri MVI Office,16.4318209,80.5688069,"Mangalagiri, Amaravati, Mangalagiri Mandal, Guntur District, Andhra Pradesh, 522503, India",LOCALITY_PROXY
+Andhra Pradesh,AP516,Vuyyuru UO,16.3649657,80.8426132,"Vuyyuru, Vuyyuru Mandal, Krishna District, Andhra Pradesh, 521165, India",LOCALITY_PROXY
+Andhra Pradesh,AP537,Tanuku UO,16.7529179,81.6760463,"Tanuku, Tanuku Mandal, West Godavari District, Andhra Pradesh, 534211, India",LOCALITY_PROXY
+Andhra Pradesh,AP602,Dharamavaram Unit Office,,,,NOT_FOUND
+Andhra Pradesh,AP603,Srikalahasthi MVI Office,13.7490348,79.6885174,"Srikalahasthi Bypass Bus Stop, SH480, Srikalahasti Urban, Srikalahasti, Srikalahasti Mandal, Tirupati District, Andhra Pradesh, 517644, India",LOCALITY_PROXY
+Andhra Pradesh,AP605,Ramachandrapuram UO,16.8338968,82.0311328,"Ramachandrapuram, Ramachandrapuram Mandal, Dr. B.R. Ambedkar Konaseema District, Andhra Pradesh, 533255, India",LOCALITY_PROXY
+Andhra Pradesh,AP607,Piduguralla UO,16.4822329,79.8856947,"Piduguralla, Piduguralla Mandal, Palnadu District, Andhra Pradesh, 522413, India",LOCALITY_PROXY
+Andhra Pradesh,AP616,Jaggayyapet UO,16.8916569,80.0993016,"Jaggayyapet Municipal Park, Indira Nagar, Jaggayyapeta, Jaggayyapeta Mandal, NTR District, Andhra Pradesh, 521175, India",LOCALITY_PROXY
+Andhra Pradesh,AP637,Palakole UO,,,,NOT_FOUND
+Andhra Pradesh,AP7,Guntur RTA,16.2915189,80.4541588,"Guntur, Guntur Mandal, Guntur District, Andhra Pradesh, 522001, India",LOCALITY_PROXY
+Andhra Pradesh,AP702,Kalyandurg RTO Office,14.5410188,77.2157886,"Kalyandurg Mandal, Anantapuramu District, Andhra Pradesh, India",LOCALITY_PROXY
+Andhra Pradesh,AP705,Ravulapalem UO,16.7607989,81.8435349,"Ravulapalem, Ravulapalem Mandal, Dr. B.R. Ambedkar Konaseema District, Andhra Pradesh, 533464, India",LOCALITY_PROXY
+Andhra Pradesh,AP707,Tenali RTA,16.2377735,80.6464219,"Tenali, Tenali Mandal, Guntur District, Andhra Pradesh, 522201, India",LOCALITY_PROXY
+Andhra Pradesh,AP837,Devarapalli Unit Office,,,,NOT_FOUND
+Andhra Pradesh,AP905,Chintoor,17.7535803,81.4072645,"ITDA Chintoor, Rajahmundry - Maredumilli - Bhadrachalam Road, Chinturu Town Area, Errampeta, Chinturu, Chintur Mandal, Polavaram District, Andhra Pradesh, 507126, India",LOCALITY_PROXY
+Arunachal Pradesh,AR1,Itanagar Capital Region,,,,NOT_FOUND
+Arunachal Pradesh,AR11,Lohit,28.0350162,96.1713515,"Lohit, Arunachal Pradesh, India",LOCALITY_PROXY
+Arunachal Pradesh,AR12,Changlang,27.2698797,96.0602442,"Changlang, Arunachal Pradesh, India",LOCALITY_PROXY
+Arunachal Pradesh,AR13,Tirap,27.030169,95.4979175,"Tirap, Arunachal Pradesh, India",LOCALITY_PROXY
+Arunachal Pradesh,AR16,Lower Dibang Valley,28.2149563,95.878774,"Lower Dibang Valley, Arunachal Pradesh, 792110, India",LOCALITY_PROXY
+Arunachal Pradesh,AR2,Yupia,27.1462282,93.7205996,"Yupia, Doimukh SDO, Papum Pare, Arunachal Pradesh, 791109, India",LOCALITY_PROXY
+Arunachal Pradesh,AR20,Namsai,27.7140306,96.0159709,"Namsai, Arunachal Pradesh, India",LOCALITY_PROXY
+Arunachal Pradesh,AR22,Lower Siang,27.8006983,94.5650233,"Lower Siang, Arunachal Pradesh, 787052, India",LOCALITY_PROXY
+Arunachal Pradesh,AR25,Leparada,,,,NOT_FOUND
+Arunachal Pradesh,AR3,Tawang,27.5879186,91.863733,"Tawang, Tawang Circle, Tawang district, Arunachal Pradesh, India",LOCALITY_PROXY
+Arunachal Pradesh,AR4,West Kameng,27.2986936,92.4741211,"West Kameng, Arunachal Pradesh, India",LOCALITY_PROXY
+Arunachal Pradesh,AR5,East Kameng,27.557781,93.0753012,"East Kameng, Arunachal Pradesh, 790102, India",LOCALITY_PROXY
+Arunachal Pradesh,AR6,Lower Subansiri,27.6059753,93.8669707,"Lower Subansiri, Arunachal Pradesh, 791120, India",LOCALITY_PROXY
+Arunachal Pradesh,AR7,Upper Subansiri,28.2596054,94.0938106,"Upper Subansiri, Arunachal Pradesh, 791122, India",LOCALITY_PROXY
+Arunachal Pradesh,AR8,West Siang,28.4,94.55,"West Siang, Siang district, Arunachal Pradesh, India",LOCALITY_PROXY
+Arunachal Pradesh,AR9,East Siang,28.3,95.15,"East Siang, Upper Siang district, Arunachal Pradesh, India",LOCALITY_PROXY
+Assam,AS1,Kamrup,26.1468861,91.2227397,"Kamrup, Assam, India",LOCALITY_PROXY
+Assam,AS10,Karimganj,24.5828196,92.3725487,"Karimganj, Assam, India",LOCALITY_PROXY
+Assam,AS11,Cachar,24.75864,92.8816648,"Cachar, Assam, India",LOCALITY_PROXY
+Assam,AS12,Sonitpur,26.7677707,92.7014089,"Sonitpur, Assam, India",LOCALITY_PROXY
+Assam,AS13,Darrang,26.4373481,92.0047145,"Darrang, Assam, India",LOCALITY_PROXY
+Assam,AS14,Nalbari,26.3533632,91.3983662,"Nalbari, Assam, India",LOCALITY_PROXY
+Assam,AS15,Barpeta,26.345941,91.039708,"Barpeta, Assam, India",LOCALITY_PROXY
+Assam,AS16,Kokrajhar,26.4912104,90.1215209,"Kokrajhar, Assam, India",LOCALITY_PROXY
+Assam,AS17,Dhubri,26.132275,90.1249962,"Dhubri, Assam, India",LOCALITY_PROXY
+Assam,AS18,Goalpara,26.0491877,90.6001859,"Goalpara, Assam, India",LOCALITY_PROXY
+Assam,AS19,Bongaigaon,26.4800126,90.5580387,"Bongaigaon, Bongaigaon (Pt), Bongaigaon, Assam, 783380, India",LOCALITY_PROXY
+Assam,AS2,Nagaon,26.3313646,92.7524763,"Nagaon, Assam, India",LOCALITY_PROXY
+Assam,AS21,Morigaon,26.252165,92.3421071,"Morigaon, Marigaon, Assam, 782105, India",LOCALITY_PROXY
+Assam,AS22,Dhemaji,27.5945778,94.7254792,"Dhemaji, Assam, India",LOCALITY_PROXY
+Assam,AS23,Tinsukia,27.4879722,95.3601855,"Tinsukia, Assam, 786100, India",LOCALITY_PROXY
+Assam,AS24,Hailakandi,24.6846916,92.5645836,"Hailakandi, Hailakandi district, Assam, 788151, India",LOCALITY_PROXY
+Assam,AS25,Kamrup(Rural),,,,NOT_FOUND
+Assam,AS26,Chirang,26.6464231,90.624157,"Chirang, Assam, India",LOCALITY_PROXY
+Assam,AS27,Udalguri,26.7047238,92.0421507,"Udalguri, Assam, India",LOCALITY_PROXY
+Assam,AS28,Baska,26.6758202,91.3388225,"Baska, Baksa, Assam, India",LOCALITY_PROXY
+Assam,AS29,Majuli,27.0219529,94.327423,"Majuli, Assam, India",LOCALITY_PROXY
+Assam,AS3,Jorhat,26.7577925,94.2079645,"Jorhat, Jorhat East, Jorhat, Assam, 785001, India",LOCALITY_PROXY
+Assam,AS31,Hojai,25.9629402,92.981829,"Hojai, Assam, India",LOCALITY_PROXY
+Assam,AS32,Biswanath Chariali,26.72667,93.147765,"Sub-Divisional Hospital, Biswanath Charali, one way road, Bishwanath Chariali, Biswanath, Sonitpur, Assam, 784176, India",LOCALITY_PROXY
+Assam,AS33,Charaideo,27.0696859,95.0642272,"Charaideo, Assam, India",LOCALITY_PROXY
+Assam,AS34,South Salmara,25.9056914,89.9918057,"South Salmara, South Salmara-Mankachar, Assam, India",LOCALITY_PROXY
+Assam,AS36,Bajali,26.5406805,91.168727,"Bajali, Assam, India",LOCALITY_PROXY
+Assam,AS4,Sivasagar,26.9834936,94.6394226,"Sivasagar, Sibsagar, Sivasagar, Assam, 785600, India",LOCALITY_PROXY
+Assam,AS5,Golaghat,26.5108262,93.9743686,"Golaghat, Assam, 785621, India",LOCALITY_PROXY
+Assam,AS6,Dibrugarh,27.4844597,94.9019447,"Dibrugarh, Dibrugarh East, Dibrugarh, Assam, 786001, India",LOCALITY_PROXY
+Assam,AS7,Lakhimpur,27.1763356,94.1992932,"Lakhimpur, Assam, India",LOCALITY_PROXY
+Assam,AS8,Dima Hasao,25.4003625,93.0752292,"Dima Hasao, Assam, India",LOCALITY_PROXY
+Assam,AS9,Karbi Anglong,26.0712781,93.4552969,"Karbi Anglong, Assam, India",LOCALITY_PROXY
+Bihar,BR1,Patna,25.6093239,85.1235252,"Patna, Patna Rural, Patna, Bihar, India",LOCALITY_PROXY
+Bihar,BR10,Bhagalpur,25.2861354,87.1304229,"Bhagalpur, Bihar, India",LOCALITY_PROXY
+Bihar,BR11,Purnea,25.7773312,87.4731227,"Purnia, Purnia East, Purnia, Bihar, 854301, India",LOCALITY_PROXY
+Bihar,BR19,Saharsa,25.8330757,86.6143751,"Saharsa, Bihar, India",LOCALITY_PROXY
+Bihar,BR2,Gaya,24.7964355,85.0079563,"Gaya, Gaya Town C.D.Block, Gaya, Bihar, 823001, India",LOCALITY_PROXY
+Bihar,BR21,Nalanda,25.1364914,85.4436546,"Nalanda, Kapatia, Silao, Nalanda, Bihar, 803111, India",LOCALITY_PROXY
+Bihar,BR22,Bettiah,26.8023,84.5074,"Bettiah, West Champaran, Bihar, 845438, India",LOCALITY_PROXY
+Bihar,BR24,Rohtas,24.9394143,84.0197031,"Rohtas, Bihar, India",LOCALITY_PROXY
+Bihar,BR25,Jehanabad,25.1529579,85.0065043,"Jehanabad, Bihar, India",LOCALITY_PROXY
+Bihar,BR26,Aurangabad,24.8033201,84.4110198,"Aurangabad, Bihar, India",LOCALITY_PROXY
+Bihar,BR27,Nawada,24.8173249,85.5179085,"Nawada, Bihar, India",LOCALITY_PROXY
+Bihar,BR28,Gopalganj,26.4211166,84.3739133,"Gopalganj, Bihar, India",LOCALITY_PROXY
+Bihar,BR29,Siwan,26.131008,84.3910745,"Siwan, Bihar, India",LOCALITY_PROXY
+Bihar,BR3,Bhojpur,25.4501182,84.5635193,"Bhojpur, Bihar, India",LOCALITY_PROXY
+Bihar,BR30,Sitamarhi,26.5942841,85.500428,"Sitamarhi, Dumra, Sitamarhi, Bihar, 843302, India",LOCALITY_PROXY
+Bihar,BR31,Vaishali,25.7491703,85.3972164,"Vaishali, Bihar, India",LOCALITY_PROXY
+Bihar,BR32,Madhubani,26.3503076,86.2296424,"Madhubani, Bihar, India",LOCALITY_PROXY
+Bihar,BR33,Samastipur,25.7747885,85.8672314,"Samastipur, Bihar, India",LOCALITY_PROXY
+Bihar,BR34,Khagaria,25.4930513,86.6982264,"Khagaria, Bihar, India",LOCALITY_PROXY
+Bihar,BR37,Kishanganj,26.2984144,87.9466715,"Kishanganj, Bihar, India",LOCALITY_PROXY
+Bihar,BR38,Araria,26.1346459,87.4654062,"Araria, Araria District, Bihar, 854311, India",LOCALITY_PROXY
+Bihar,BR39,Katihar,25.5586421,87.6457196,"Katihar, Bihar, India",LOCALITY_PROXY
+Bihar,BR4,Chapara,26.1729707,85.3306502,"Chapra Dharampur Jaddu, Muzaffarpur, Kanti, Muzaffarpur, Bihar, 843108, India",LOCALITY_PROXY
+Bihar,BR43,Madhepura,25.7806118,86.9364753,"Madhepura, Bihar, India",LOCALITY_PROXY
+Bihar,BR44,Buxur,,,,NOT_FOUND
+Bihar,BR45,Bhabhua,,,,NOT_FOUND
+Bihar,BR46,Jamui,24.7562514,86.3011128,"Jamui, Bihar, India",LOCALITY_PROXY
+Bihar,BR5,Motihari,26.6506888,84.9114654,"Motihari, East Champaran, Bihar, India",LOCALITY_PROXY
+Bihar,BR50,Supaul,26.2768089,86.7959614,"Supaul, Bihar, India",LOCALITY_PROXY
+Bihar,BR51,Banka,24.8328273,86.8161114,"Banka, Bihar, India",LOCALITY_PROXY
+Bihar,BR52,Sheikhpura,25.1250741,85.8160771,"Sheikhpura, Bihar, India",LOCALITY_PROXY
+Bihar,BR53,Lakhisarai,25.1543938,86.1744959,"Lakhisarai, Bihar, India",LOCALITY_PROXY
+Bihar,BR55,Sheohar,26.4934234,85.2717561,"Sheohar, Bihar, 843329, India",LOCALITY_PROXY
+Bihar,BR56,Arawal,,,,NOT_FOUND
+Bihar,BR6,Muzaffarpur,26.1482548,85.3316097,"Muzaffarpur, Bihar, India",LOCALITY_PROXY
+Bihar,BR7,Darbhanga,26.0829899,86.0324951,"Darbhanga, Bihar, India",LOCALITY_PROXY
+Bihar,BR8,Munger,25.2202864,86.5161484,"Munger, Bihar, India",LOCALITY_PROXY
+Bihar,BR9,Begusarai,25.5125411,86.0883392,"Begusarai, Bihar, India",LOCALITY_PROXY
+Chandigarh,CH1,Chandigarh UT (RLA and STA),,,,NOT_FOUND
+Chhattisgarh,CG10,Bilaspur RTO,22.1638486,82.1365923,"Bilaspur, Chhattisgarh, India",LOCALITY_PROXY
+Chhattisgarh,CG11,Janjgir Champa DTO,21.986403,82.5536606,"Janjgir-Champa, Chhattisgarh, India",LOCALITY_PROXY
+Chhattisgarh,CG12,Korba DTO,22.5198217,82.6350029,"Korba, Chhattisgarh, India",LOCALITY_PROXY
+Chhattisgarh,CG13,Raigarh DTO,22.2361795,83.3529534,"Raigarh, Chhattisgarh, India",LOCALITY_PROXY
+Chhattisgarh,CG14,Jashpur DTO,22.770251,83.9708013,"Jashpur, Chhattisgarh, India",LOCALITY_PROXY
+Chhattisgarh,CG15,Ambikapur RTO,23.1226343,83.1981886,"امبیکاپور, Ambikapur Tahsil, Surguja, Chhattisgarh, India",LOCALITY_PROXY
+Chhattisgarh,CG16,Baikunthpur DTO,23.2648727,82.5599988,"Baikunthpur, Baikunthpur Tahsil, Koriya, Chhattisgarh, 497335, India",LOCALITY_PROXY
+Chhattisgarh,CG17,Jagdalpur RTO,19.0870758,82.0235715,"Jagdalpur, Jagdalpur Tahsil, Bastar, Chhattisgarh, 494001, India",LOCALITY_PROXY
+Chhattisgarh,CG18,Dantewada DTO,18.8640648,81.3833947,"Dantewada, Chhattisgarh, India",LOCALITY_PROXY
+Chhattisgarh,CG19,Kanker DTO,20.2692747,81.4932111,"Kanker, Kanker Tahsil, Uttar Bastar Kanker, Chhattisgarh, 494334, India",LOCALITY_PROXY
+Chhattisgarh,CG20,Bijapur DTO,18.7935679,80.815939,"Bijapur, Chhattisgarh, India",LOCALITY_PROXY
+Chhattisgarh,CG21,Narayanpur DTO,19.5842032,81.1136986,"Narayanpur, Chhattisgarh, 494661, India",LOCALITY_PROXY
+Chhattisgarh,CG22,Baloda Bazar DTO,21.5731848,82.2994821,"Baloda Bazar, Chhattisgarh, India",LOCALITY_PROXY
+Chhattisgarh,CG23,Gariyaband DTO,20.5267561,82.1917217,"Bindranavagarh(Gariyaband) Tahsil, Gariaband, Chhattisgarh, India",LOCALITY_PROXY
+Chhattisgarh,CG24,Balod DTO,20.7277192,81.1446948,"Balod, Chhattisgarh, India",LOCALITY_PROXY
+Chhattisgarh,CG25,Bemetara DTO,21.6783867,81.4412578,"Bemetara, Chhattisgarh, India",LOCALITY_PROXY
+Chhattisgarh,CG26,Sukma DTO,18.2665423,81.2925234,"Sukma, Chhattisgarh, India",LOCALITY_PROXY
+Chhattisgarh,CG27,Kondagaon DTO,19.5885769,81.6628742,"Kondagaon, Chhattisgarh, India",LOCALITY_PROXY
+Chhattisgarh,CG28,Mungeli DTO,22.0661098,81.6874282,"Mungeli, Chhattisgarh, India",LOCALITY_PROXY
+Chhattisgarh,CG29,Surajpur DTO,23.3577769,82.9761277,"Surajpur, Chhattisgarh, India",LOCALITY_PROXY
+Chhattisgarh,CG30,Balrampur DTO,23.6282576,83.4810916,"Balrampur, Chhattisgarh, India",LOCALITY_PROXY
+Chhattisgarh,CG31,Gaurela-Pendra-Marwahi DTO,22.8313186,81.958966,"Gaurela-Pendra-Marwahi, Chhattisgarh, India",LOCALITY_PROXY
+Chhattisgarh,CG4,Raipur RTO,21.2380912,81.6336993,"Raipur, Raipur Tahsil, Raipur, Chhattisgarh, 493332, India",LOCALITY_PROXY
+Chhattisgarh,CG5,Dhamtari DTO,20.5326259,81.7155987,"Dhamtari, Chhattisgarh, India",LOCALITY_PROXY
+Chhattisgarh,CG6,Mahasamund DTO,21.1922846,82.4890263,"Mahasamund, Chhattisgarh, India",LOCALITY_PROXY
+Chhattisgarh,CG7,Durg RTO,21.1982964,81.4007922,"Durg, Chhattisgarh, India",LOCALITY_PROXY
+Chhattisgarh,CG8,Rajnandgaon ARTO,,,,NOT_FOUND
+Chhattisgarh,CG9,Kawardha DTO,22.0059254,81.2332055,"Kawardha, Kawardha Tahsil, Kabirdham, Chhattisgarh, 491995, India",LOCALITY_PROXY
+Delhi,DL1,Old Delhi (Mall Road),,,,NOT_FOUND
+Delhi,DL10,Central (Raja Garden),,,,NOT_FOUND
+Delhi,DL11,Outer North (Rohini-I),28.6792913,77.0943983,"Outer Ring Road, Paschim Vihar, Rohini, Delhi, North West Delhi, Delhi, 110056, India",LOCALITY_PROXY
+Delhi,DL12,North (Burari),,,,NOT_FOUND
+Delhi,DL13,North West (Rohini-II),28.7118315,77.1238141,"New India Apartments, Sector 9, Rohini, Delhi, North West Delhi, Delhi, India",LOCALITY_PROXY
+Delhi,DL2,New Delhi (Jam Nagar House),,,,NOT_FOUND
+Delhi,DL3,South (Lado Sarai),28.5436483,77.1800515,"Fertilizer Association of India, Shaheed Jeet Singh Marg, Lado Sarai, South, Delhi, South Delhi, Delhi, 110030, India",LOCALITY_PROXY
+Delhi,DL4,West (Hari Nagar),19.1867595,72.9766076,"TMT SATIS West, Hari Dada Chawl, Kopri, Thane, Thane Subdistrict, Thane, Maharashtra, 400602, India",LOCALITY_PROXY
+Delhi,DL5,North East (Loni),28.6965563,77.2914521,"India Gas Limited CNG Station, Loni Road, Balbir Nagar Extension, Shahdara, Babarpur, Shahdara North, Delhi, North East Delhi, Delhi, 110093, India",LOCALITY_PROXY
+Delhi,DL51,Rajpur Road/Viu Burari,,,,NOT_FOUND
+Delhi,DL52,Taxi Unit HQ,,,,NOT_FOUND
+Delhi,DL53,Auto Unit HQ,,,,NOT_FOUND
+Delhi,DL6,South East (Sarai Kale Khan),,,,NOT_FOUND
+Delhi,DL7,East (Mayur Vihar),28.5953961,77.296491,"United India Apartments, Trilok Puri, Mayur Vihar, Shahdara South, Delhi, East Delhi, Delhi, 110091, India",LOCALITY_PROXY
+Delhi,DL8,Central North (Wazirpur),,,,NOT_FOUND
+Delhi,DL9,South West (Dwarka),28.5856255,77.0704986,"Aap ka Bazar, D-455, Palam Ext., Sector 7, Dwarka, New Delhi, (India) - 110075, Shiksha Bharti School Road, Najafgarh, Dwarka, South West Delhi, Delhi, 110075, India",LOCALITY_PROXY
+Goa,GA10,Canacona RTO,15.0069072,74.0570639,"Canacona, Kushavati, Goa, 403702, India",LOCALITY_PROXY
+Goa,GA11,Pernem RTO,15.7089964,73.8167602,"Pernem, NH66, Malpe, Pernem, North Goa, Goa, 403512, India",LOCALITY_PROXY
+Goa,GA12,Dharbandora RTO,15.3883514,74.1837204,"Dharbandora, Kushavati, Goa, 403410, India",LOCALITY_PROXY
+Goa,GA3,Mapusa RTO,15.590853,73.8102146,"Mapusa, Bardez, North Goa, Goa, 403507, India",LOCALITY_PROXY
+Goa,GA4,Bicholim RTO,15.5557695,73.977291,"Bicholim, North Goa, Goa, India",LOCALITY_PROXY
+Goa,GA5,Ponda RTO,15.4035516,74.0101676,"Ponda, South Goa, Goa, India",LOCALITY_PROXY
+Goa,GA6,Vasco RTO,15.3984159,73.8128829,"Vasco, Mormugao, South Goa, Goa, 403802, India",LOCALITY_PROXY
+Goa,GA7,Panaji RTO,15.4989946,73.8282141,"Panaji, Tiswadi, North Goa, Goa, 403001, India",LOCALITY_PROXY
+Goa,GA8,Margao RTO,15.272923,73.9583159,"Margao, Salcete, South Goa, Goa, 403601, India",LOCALITY_PROXY
+Goa,GA9,Quepem RTO,15.2142541,74.0707793,"Quepem, Kushavati, Goa, 403705, India",LOCALITY_PROXY
+Gujarat,GJ1,Ahmedabad,23.0215374,72.5800568,"Ahmedabad, Gujarat, 380001, India",LOCALITY_PROXY
+Gujarat,GJ10,Jamnagar,22.4732415,70.0552102,"Jamnagar, Jamnagar City Taluka, Jamnagar, Gujarat, 361001, India",LOCALITY_PROXY
+Gujarat,GJ11,Junagadh,21.5220416,70.4582458,"Junagadh, Junagadh City Taluka, Junagadh, Gujarat, 362015, India",LOCALITY_PROXY
+Gujarat,GJ12,Kachchh,23.583333,70.0,"Kutch, Gujarat, India",LOCALITY_PROXY
+Gujarat,GJ13,Surendranagar,22.8251395,71.6209736,"Surendranagar, Gujarat, India",LOCALITY_PROXY
+Gujarat,GJ14,Amreli,21.4176122,71.249609,"Amreli, Gujarat, India",LOCALITY_PROXY
+Gujarat,GJ15,Valsad,20.4321957,73.1409893,"Valsad, Gujarat, India",LOCALITY_PROXY
+Gujarat,GJ16,Bharuch,21.7080427,72.9956936,"Bharuch, Bharuch Taluka, Bharuch, Gujarat, India",LOCALITY_PROXY
+Gujarat,GJ17,Panchmahal,,,,ERROR
+Gujarat,GJ18,Gandhinagar,,,,ERROR
+Gujarat,GJ19,Bardoli,21.1338291,73.1053896,"Bardoli, SH165, Bardoli, Bardoli Taluka, Surat, Gujarat, 394601, India",LOCALITY_PROXY
+Gujarat,GJ2,Mehsana,23.6012628,72.3741516,"Mehsana Airport, Kamalpath, Rajivbrigade Nagar, Brahmni Nagar, Mahesana Taluka, Mahesana, Gujarat, 384001, India",LOCALITY_PROXY
+Gujarat,GJ20,Dahod,22.9194099,74.1342725,"Dahod, Gujarat, India",LOCALITY_PROXY
+Gujarat,GJ21,Navsari,20.952407,72.9323831,"Navsari, Navsari Taluka, Navsari, Gujarat, 396445, India",LOCALITY_PROXY
+Gujarat,GJ22,Narmada,21.7392624,73.6262458,"Narmada, Gujarat, India",LOCALITY_PROXY
+Gujarat,GJ23,Anand,22.4739858,72.7361779,"Anand, Gujarat, India",LOCALITY_PROXY
+Gujarat,GJ24,Patan,23.773753,71.6798581,"Patan, Gujarat, India",LOCALITY_PROXY
+Gujarat,GJ25,Porbandar,21.6505229,69.6565371,"Porbandar, Terminal Road, Ranavav Taluka, Porbandar, Gujarat, 360578, India",LOCALITY_PROXY
+Gujarat,GJ26,Tapi,21.1916567,73.5560631,"Tapi, Gujarat, India",LOCALITY_PROXY
+Gujarat,GJ27,Ahmedabad East,22.9947147,72.6119833,"Kamal Hospital, Ahmedabad, BRTS Station, Dalal Colony, Maninagar East, Maninagar Taluka, Ahmedabad, Gujarat, 380008, India",LOCALITY_PROXY
+Gujarat,GJ3,Rajkot,22.3053263,70.8028377,"Rajkot, Rajkot East Taluka, Rajkot, Gujarat, 360001, India",LOCALITY_PROXY
+Gujarat,GJ30,Aahwa,,,,NOT_FOUND
+Gujarat,GJ31,Modasa,23.4634245,73.2990631,"Modasa, Modasa Taluka, Aravalli, Gujarat, 383315, India",LOCALITY_PROXY
+Gujarat,GJ32,Veraval,20.9101099,70.365279,"Veraval, Patan Veraval Taluka, Gir Somnath, Gujarat, 362265, India",LOCALITY_PROXY
+Gujarat,GJ33,Botad,22.0467097,71.6689617,"Botad, Gujarat, India",LOCALITY_PROXY
+Gujarat,GJ34,Chhotaudaipur,,,,NOT_FOUND
+Gujarat,GJ35,Lunavada,23.1290668,73.611114,"Lunavada, Lunavada Taluka, Mahisagar, Gujarat, 389230, India",LOCALITY_PROXY
+Gujarat,GJ36,Morbi,22.8003959,70.886232,"Morbi, Gujarat, India",LOCALITY_PROXY
+Gujarat,GJ37,Khambhaliya,22.2176085,69.6578939,"Khambhaliya, NH151A, Khambhaliya, Khambhalia Taluka, Devbhumi Dwaraka, Gujarat, 361300, India",LOCALITY_PROXY
+Gujarat,GJ38,"Ahmedabad (Rural), Bawla ARTO",,,,NOT_FOUND
+Gujarat,GJ39,Kachchh East,23.0028907,69.9851475,"Kachchh Branch Canal, Bhadreshwar-Mathak, વલડીયા બિટ્ટા ઈસ્ટ, Anjar Taluka, Kutch, Gujarat, 370110, India",LOCALITY_PROXY
+Gujarat,GJ4,Bhavnagar,21.7718836,72.1416449,"Bhavnagar, Bhavnagar Taluka, Bhavnagar, Gujarat, 364001, India",LOCALITY_PROXY
+Gujarat,GJ40,Tharad,24.3897272,71.6292685,"Tharad, Tharad Taluka, Vav-Tharad, Gujarat, 385565, India",LOCALITY_PROXY
+Gujarat,GJ5,Surat,21.2094892,72.8317058,"Surat, Katargam Taluka, Surat, Gujarat, 395003, India",LOCALITY_PROXY
+Gujarat,GJ6,Vadodara,22.2973142,73.1942567,"Vadodara, Vadodara Rural Taluka, Vadodara, Gujarat, 390001, India",LOCALITY_PROXY
+Gujarat,GJ7,Kheda,22.8532503,72.9953586,"Kheda, Gujarat, India",LOCALITY_PROXY
+Gujarat,GJ8,Banaskantha,24.2693869,72.5367513,"Banaskantha, Gujarat, India",LOCALITY_PROXY
+Gujarat,GJ9,Sabarkantha,23.8688505,73.013784,"Sabarkantha, Gujarat, India",LOCALITY_PROXY
+Haryana,HR1,Ambala City,30.3780749,76.7646449,"Ambala City, Manav Chowk, Ambala, Ambala Cantt, Ambala, Haryana, 134002, India",LOCALITY_PROXY
+Haryana,HR10,Sonepat,28.9895406,77.1510394,"IIIT Sonepat, Sonipat-Baghpat Road, Khewra, Sonipat, Haryana, India",LOCALITY_PROXY
+Haryana,HR11,Gohana,29.1189406,76.6705443,"Gohana, Sonipat, Haryana, India",LOCALITY_PROXY
+Haryana,HR12,Rohtak,28.9010899,76.5801935,"Rohtak, Haryana, 124001, India",LOCALITY_PROXY
+Haryana,HR13,Bahadurgarh,28.6933239,76.9332373,"Bahadurgarh, Jhajjar, Haryana, 124507, India",LOCALITY_PROXY
+Haryana,HR14,Jhajhar,27.8083715,75.3112793,"Jhajhar, Nawalgarh Tehsil, Jhunjhunu, Rajasthan, 333304, India",LOCALITY_PROXY
+Haryana,HR15,Meham,28.9674025,76.2953562,"Meham, Maham, Rohtak, Haryana, 124112, India",LOCALITY_PROXY
+Haryana,HR16,Bhiwani,28.7931703,76.1391283,"Bhiwani, Haryana, 125021, India",LOCALITY_PROXY
+Haryana,HR17,Siwani,28.8241239,75.5956446,"Siwani, Bhiwani, Haryana, India",LOCALITY_PROXY
+Haryana,HR18,Loharu,28.4279477,75.8054759,"Loharu, Bhiwani, Haryana, 127201, India",LOCALITY_PROXY
+Haryana,HR19,Charkhi Dadri,28.6000997,76.1123707,"Charkhi Dadri, Haryana, India",LOCALITY_PROXY
+Haryana,HR2,Jagadhari,30.1689,77.3019,"Jagadhari, Jagadhri, Yamunanagar, Haryana, 135003, India",LOCALITY_PROXY
+Haryana,HR20,Hisar,29.2396596,75.8174505,"Hisar, Haryana, India",LOCALITY_PROXY
+Haryana,HR207,"M/S Pasco Motors LLP, 40 Mile Stone(F.C)",,,,NOT_FOUND
+Haryana,HR21,Hansi,29.140992,75.9787139,"Hansi, Hisar, Haryana, India",LOCALITY_PROXY
+Haryana,HR22,Fatehabad,29.5359209,75.5752901,"Fatehabad, Haryana, India",LOCALITY_PROXY
+Haryana,HR23,Tohana,29.7107922,75.9042326,"Tohana, Fatehabad, Haryana, 125120, India",LOCALITY_PROXY
+Haryana,HR24,Sirsa,29.6063041,74.9036568,"Sirsa, Haryana, India",LOCALITY_PROXY
+Haryana,HR25,Dabwali,29.8327537,74.6367292,"Dabwali, Sirsa, Haryana, India",LOCALITY_PROXY
+Haryana,HR26,SDM Gurugram,,,,NOT_FOUND
+Haryana,HR27,Nuh,27.9935177,77.0419634,"Nuh, Haryana, India",LOCALITY_PROXY
+Haryana,HR28,Ferozepur Zirkha,,,,NOT_FOUND
+Haryana,HR29,Ballabgarh,28.2940728,77.3592238,"Ballabgarh, Faridabad, Haryana, India",LOCALITY_PROXY
+Haryana,HR3,Panchkula,30.6975401,76.8551066,"Panchkula, Haryana, 134108, India",LOCALITY_PROXY
+Haryana,HR30,Palwal,28.0599426,77.3223422,"Palwal, Haryana, India",LOCALITY_PROXY
+Haryana,HR31,Jind,29.3152073,76.314082,"Jind, Haryana, 126100, India",LOCALITY_PROXY
+Haryana,HR32,Narwana,29.5830598,76.0754066,"Narwana, Jind, Haryana, 126116, India",LOCALITY_PROXY
+Haryana,HR33,Safidon,29.378315,76.627283,"Safidon, Jind, Haryana, 126112, India",LOCALITY_PROXY
+Haryana,HR34,Mahendergarh,28.2726226,76.1493925,"Civil Hospital Mahendergarh, NH148B, Mahendragarh, Haryana, 123029, India",LOCALITY_PROXY
+Haryana,HR35,Narnaul,28.0438456,76.1062015,"Narnaul, Mahendragarh, Haryana, 123001, India",LOCALITY_PROXY
+Haryana,HR36,Rewari,28.1956468,76.6165179,"Rewari, Haryana, 123110, India",LOCALITY_PROXY
+Haryana,HR37,RTA Ambala,30.3843674,76.770421,"Ambala, Ambala Cantt, Ambala, Haryana, 134002, India",LOCALITY_PROXY
+Haryana,HR38,"RTA, Faridabad",28.4031478,77.3105561,"Faridabad, Haryana, 121001, India",LOCALITY_PROXY
+Haryana,HR39,"RTA, Hisar",29.2396596,75.8174505,"Hisar, Haryana, India",LOCALITY_PROXY
+Haryana,HR4,Naraingarh,30.4455761,77.1256318,"Naraingarh, Ambala, Haryana, 134203, India",LOCALITY_PROXY
+Haryana,HR40,Assandh,29.5675386,76.6446102,"Assandh, Karnal, Haryana, India",LOCALITY_PROXY
+Haryana,HR41,Pehowa,29.9988844,76.5582773,"Pehowa, Kurukshetra, Haryana, India",LOCALITY_PROXY
+Haryana,HR42,Ganaur,29.1378351,77.0202921,"Ganaur, Sonipat, Haryana, India",LOCALITY_PROXY
+Haryana,HR43,Kosli,28.3921086,76.4501216,"Kosli, Rewari, Haryana, India",LOCALITY_PROXY
+Haryana,HR44,Ellnabad,,,,NOT_FOUND
+Haryana,HR45,"RTA, Karnal",29.7255766,76.9106924,"Karnal, Haryana, India",LOCALITY_PROXY
+Haryana,HR46,"RTA, Rohtak",28.9010899,76.5801935,"Rohtak, Haryana, 124001, India",LOCALITY_PROXY
+Haryana,HR47,"RTA, Rewari",28.1956468,76.6165179,"Rewari, Haryana, 123110, India",LOCALITY_PROXY
+Haryana,HR48,Tosham,28.7799405,75.8282639,"Tosham, Bhiwani, Haryana, India",LOCALITY_PROXY
+Haryana,HR49,SDM Office Kalka,,,,NOT_FOUND
+Haryana,HR5,Karnal,29.7255766,76.9106924,"Karnal, Haryana, India",LOCALITY_PROXY
+Haryana,HR50,Hodel,,,,NOT_FOUND
+Haryana,HR51,Faridabad,28.4031478,77.3105561,"Faridabad, Haryana, 121001, India",LOCALITY_PROXY
+Haryana,HR52,Hathin,28.0353892,77.2243198,"Hathin, Palwal, Haryana, 121103, India",LOCALITY_PROXY
+Haryana,HR54,Barara,30.2423627,77.0460519,"Barara, Ambala, Haryana, India",LOCALITY_PROXY
+Haryana,HR55,"RTA, Gurgaon",28.4646148,77.0299194,"Gurugram, Haryana, 122001, India",LOCALITY_PROXY
+Haryana,HR56,"RTA, Jind",29.3152073,76.314082,"Jind, Haryana, 126100, India",LOCALITY_PROXY
+Haryana,HR57,"RTA, Sirsa",29.6063041,74.9036568,"Sirsa, Haryana, India",LOCALITY_PROXY
+Haryana,HR58,"RTA, YNR",16.5142125,80.7044426,"YNR.Heights, Vijayawada - Gannavaram - Pedda Avutapalli Road ( Old NH16 Road ), Ramavarappadu, Nidamanuru, Vijayawada Rural Mandal, NTR District, Andhra Pradesh, 521108, India",LOCALITY_PROXY
+Haryana,HR59,Ratia,29.6930173,75.5183068,"Ratia, Fatehabad, Haryana, 125051, India",LOCALITY_PROXY
+Haryana,HR6,Panipat,29.391272,76.9771681,"Panipat, Haryana, 132103, India",LOCALITY_PROXY
+Haryana,HR60,Samalkha,29.230736,77.0019919,"Samalkha, Panipat, Haryana, India",LOCALITY_PROXY
+Haryana,HR61,"RTA, Bhiwani",28.7931703,76.1391283,"Bhiwani, Haryana, 125021, India",LOCALITY_PROXY
+Haryana,HR62,"RTA, Fatehabad",29.5359209,75.5752901,"Fatehabad, Haryana, India",LOCALITY_PROXY
+Haryana,HR63,"RTA, Jhajjar At Bahadurgarh",,,,NOT_FOUND
+Haryana,HR64,"RTA, Kaithal",29.7996588,76.3989903,"Kaithal, Haryana, 136027, India",LOCALITY_PROXY
+Haryana,HR65,"RTA, Kurukshetra",29.9693747,76.8482787,"Kurukshetra, Thanesar, Kurukshetra, Haryana, 136118, India",LOCALITY_PROXY
+Haryana,HR66,"RTA, Mohindergarh",,,,NOT_FOUND
+Haryana,HR67,"RTA, Panipat",29.391272,76.9771681,"Panipat, Haryana, 132103, India",LOCALITY_PROXY
+Haryana,HR68,"RTA, Panchkula",30.6975401,76.8551066,"Panchkula, Haryana, 134108, India",LOCALITY_PROXY
+Haryana,HR69,"RTA, Sonepat",28.9895406,77.1510394,"IIIT Sonepat, Sonipat-Baghpat Road, Khewra, Sonipat, Haryana, India",LOCALITY_PROXY
+Haryana,HR7,Thanesar,29.9930395,76.8292228,"Thanesar, Kurukshetra, Haryana, India",LOCALITY_PROXY
+Haryana,HR70,Haryana Head Office CHD,,,,NOT_FOUND
+Haryana,HR71,SDM Bilaspur,,,,NOT_FOUND
+Haryana,HR72,Gurugram South,28.5158272,77.0453164,"Masti ki Pathshala (Teach India), Carterpuri Road, Sector 1, Najafgarh, Gurugram, Haryana, 122017, India",LOCALITY_PROXY
+Haryana,HR73,"RTA, Palwal",28.0599426,77.3223422,"Palwal, Haryana, India",LOCALITY_PROXY
+Haryana,HR74,"RTA, Nuh",27.9935177,77.0419634,"Nuh, Haryana, India",LOCALITY_PROXY
+Haryana,HR75,SDM Indiri,,,,NOT_FOUND
+Haryana,HR76,Pataudi,28.3014799,76.7500701,"Pataudi, Gurugram, Haryana, India",LOCALITY_PROXY
+Haryana,HR77,SDM Beri,,,,NOT_FOUND
+Haryana,HR78,SDM Shahabad,,,,NOT_FOUND
+Haryana,HR79,SDM Kharkhonda,,,,NOT_FOUND
+Haryana,HR8,Kaithal,29.7996588,76.3989903,"Kaithal, Haryana, 136027, India",LOCALITY_PROXY
+Haryana,HR80,SDM Barwala,,,,NOT_FOUND
+Haryana,HR81,Bawal,28.0596936,76.5766168,"Bawal, Rewari, Haryana, India",LOCALITY_PROXY
+Haryana,HR82,Kanina,28.3302472,76.3091414,"Kanina Khas, Mahendragarh, Haryana, 123027, India",LOCALITY_PROXY
+Haryana,HR83,Kalayat,29.6710637,76.2952417,"Kalayat, Kaithal, Haryana, 136117, India",LOCALITY_PROXY
+Haryana,HR84,RTA Charki Dadri,,,,NOT_FOUND
+Haryana,HR85,SDM Ambala Cantonment,,,,NOT_FOUND
+Haryana,HR86,SDM Narnaund,,,,NOT_FOUND
+Haryana,HR87,SDM Badkhal,,,,NOT_FOUND
+Haryana,HR88,SDM Badhra,,,,NOT_FOUND
+Haryana,HR89,SDM Badli,,,,NOT_FOUND
+Haryana,HR9,Gulha,,,,NOT_FOUND
+Haryana,HR90,SDM Uchana,,,,NOT_FOUND
+Haryana,HR91,SDM Gharaunda,,,,NOT_FOUND
+Haryana,HR92,SDM Radaur,,,,NOT_FOUND
+Haryana,HR93,SDM Punhana,,,,NOT_FOUND
+Haryana,HR94,SDM Kalanwali,,,,NOT_FOUND
+Haryana,HR95,SDM Sampla,,,,NOT_FOUND
+Haryana,HR96,RLA Tauru,,,,NOT_FOUND
+Haryana,HR97,Ladwa,30.0346232,77.0485926,"Ladwa, Kurukshetra, Haryana, 136132, India",LOCALITY_PROXY
+Haryana,HR98,SDM Badshahpur,,,,NOT_FOUND
+Himachal Pradesh,HP10,RLA Rohru,,,,NOT_FOUND
+Himachal Pradesh,HP100,RLA Pachhad,,,,NOT_FOUND
+Himachal Pradesh,HP101,RLA Gagret,,,,NOT_FOUND
+Himachal Pradesh,HP102,RLA Kotli,,,,NOT_FOUND
+Himachal Pradesh,HP11,RLA Arki,,,,NOT_FOUND
+Himachal Pradesh,HP12,RLA Nalagarh,,,,NOT_FOUND
+Himachal Pradesh,HP123,RLA Balichowki,,,,NOT_FOUND
+Himachal Pradesh,HP124,RLA Nirmand,,,,NOT_FOUND
+Himachal Pradesh,HP125,RLA Kaffota,,,,NOT_FOUND
+Himachal Pradesh,HP127,RLA Baddi,,,,NOT_FOUND
+Himachal Pradesh,HP128,RLA Sunni,,,,NOT_FOUND
+Himachal Pradesh,HP129,RTO Dehra,31.9634133,76.1101532,"Dehra, Kangra, Himachal Pradesh, India",LOCALITY_PROXY
+Himachal Pradesh,HP13,RLA Kandaghat,,,,NOT_FOUND
+Himachal Pradesh,HP14,RLA Solan,,,,NOT_FOUND
+Himachal Pradesh,HP15,RLA Parwanoo,,,,NOT_FOUND
+Himachal Pradesh,HP16,RLA Rajgarh,,,,NOT_FOUND
+Himachal Pradesh,HP17,RLA Paonta Sahib,,,,NOT_FOUND
+Himachal Pradesh,HP18,RLA Nahan,,,,NOT_FOUND
+Himachal Pradesh,HP19,RLA Amb,,,,NOT_FOUND
+Himachal Pradesh,HP20,RLA Una,,,,NOT_FOUND
+Himachal Pradesh,HP21,RLA Barsar,,,,NOT_FOUND
+Himachal Pradesh,HP22,RLA Hamirpur,,,,NOT_FOUND
+Himachal Pradesh,HP23,RLA Ghumarvi,,,,NOT_FOUND
+Himachal Pradesh,HP24,RLA Bilaspur,,,,NOT_FOUND
+Himachal Pradesh,HP25,RLA Kalpa,,,,NOT_FOUND
+Himachal Pradesh,HP26,RLA Nichar,,,,NOT_FOUND
+Himachal Pradesh,HP27,RLA Pooh,,,,NOT_FOUND
+Himachal Pradesh,HP28,RLA Sarkaghat,,,,NOT_FOUND
+Himachal Pradesh,HP29,RLA Joginder Nagar,,,,NOT_FOUND
+Himachal Pradesh,HP3,RLA Shimla HP-03/HP-07(Urban),,,,NOT_FOUND
+Himachal Pradesh,HP30,RLA Karsog,,,,NOT_FOUND
+Himachal Pradesh,HP31,RLA Sundarnagar,,,,NOT_FOUND
+Himachal Pradesh,HP32,RLA Gohar,,,,NOT_FOUND
+Himachal Pradesh,HP33,RLA Mandi,,,,NOT_FOUND
+Himachal Pradesh,HP34,RLA Kulu,,,,NOT_FOUND
+Himachal Pradesh,HP35,RLA Ani,,,,NOT_FOUND
+Himachal Pradesh,HP36,RLA Dehra,,,,NOT_FOUND
+Himachal Pradesh,HP37,RLA Palampur,,,,NOT_FOUND
+Himachal Pradesh,HP38,RLA Nurpur,,,,NOT_FOUND
+Himachal Pradesh,HP39,RLA Dharamshala,,,,NOT_FOUND
+Himachal Pradesh,HP40,RLA Kangra,,,,NOT_FOUND
+Himachal Pradesh,HP42,RLA Kelang,,,,NOT_FOUND
+Himachal Pradesh,HP43,RLA Udaipur,,,,NOT_FOUND
+Himachal Pradesh,HP44,RLA Churah,,,,NOT_FOUND
+Himachal Pradesh,HP45,RLA Pangi,,,,NOT_FOUND
+Himachal Pradesh,HP46,RLA Bharmour,,,,NOT_FOUND
+Himachal Pradesh,HP47,RLA Dalhousie,,,,NOT_FOUND
+Himachal Pradesh,HP48,RLA Chamba,,,,NOT_FOUND
+Himachal Pradesh,HP49,RLA Banjar,,,,NOT_FOUND
+Himachal Pradesh,HP51,RLA Shimla(Rural),,,,NOT_FOUND
+Himachal Pradesh,HP53,RLA Baijnath,,,,NOT_FOUND
+Himachal Pradesh,HP54,RLA Jawali,,,,NOT_FOUND
+Himachal Pradesh,HP55,RLA Nadaun,,,,NOT_FOUND
+Himachal Pradesh,HP56,RLA Jaisingpur,,,,NOT_FOUND
+Himachal Pradesh,HP57,RLA Chuwari,,,,NOT_FOUND
+Himachal Pradesh,HP58,RLA Manali,,,,NOT_FOUND
+Himachal Pradesh,HP6,RLA Rampur Bushar,,,,NOT_FOUND
+Himachal Pradesh,HP62,STA Shimla,31.102588,77.1593982,"Shimla Station, Station street, The Retreat, Chaura Maidan, Tutikandi, Shimla (urban), Shimla, Himachal Pradesh, 171003, India",LOCALITY_PROXY
+Himachal Pradesh,HP63,RTO Shimla,31.1040393,77.1707923,"Shimla, Shimla (urban), Shimla, Himachal Pradesh, 171001, India",LOCALITY_PROXY
+Himachal Pradesh,HP64,RTO Solan,30.9077569,77.1023645,"Solan, Himachal Pradesh, 173212, India",LOCALITY_PROXY
+Himachal Pradesh,HP65,RTO Mandi,31.6516617,77.0092542,"Mandi, Himachal Pradesh, India",LOCALITY_PROXY
+Himachal Pradesh,HP66,RTO Kullu,31.9578974,77.1089232,"Kullu, Himachal Pradesh, 175100, India",LOCALITY_PROXY
+Himachal Pradesh,HP67,RTO Hamirpur,31.6539866,76.5403633,"Hamirpur, Himachal Pradesh, India",LOCALITY_PROXY
+Himachal Pradesh,HP68,RTO Dharamshala,32.2143039,76.3196717,"Dharamshala, Kangra, Himachal Pradesh, 176200, India",LOCALITY_PROXY
+Himachal Pradesh,HP69,RTO Bilaspur,31.3380959,76.7611631,"Bilaspur, Himachal Pradesh, India",LOCALITY_PROXY
+Himachal Pradesh,HP71,RTO Nahan,30.5601803,77.2923596,"Nahan, Sirmaur, Himachal Pradesh, 173001, India",LOCALITY_PROXY
+Himachal Pradesh,HP72,RTO Una,31.5834642,76.2351452,"Una, Himachal Pradesh, India",LOCALITY_PROXY
+Himachal Pradesh,HP73,RTO Chamba,32.6923316,76.1631552,"Chamba, Himachal Pradesh, India",LOCALITY_PROXY
+Himachal Pradesh,HP74,RLA Bhoranj,,,,NOT_FOUND
+Himachal Pradesh,HP75,RLA Jubbal,,,,NOT_FOUND
+Himachal Pradesh,HP76,RLA Paddhar,,,,NOT_FOUND
+Himachal Pradesh,HP77,RLA Dodra Kawar,,,,NOT_FOUND
+Himachal Pradesh,HP78,RLA Bangana,,,,NOT_FOUND
+Himachal Pradesh,HP8,RLA Chopal,,,,NOT_FOUND
+Himachal Pradesh,HP80,RLA Haroli,,,,NOT_FOUND
+Himachal Pradesh,HP82,RLA Balh,,,,NOT_FOUND
+Himachal Pradesh,HP83,RLA Jawalaji,,,,NOT_FOUND
+Himachal Pradesh,HP84,RLA Sujanpur,,,,NOT_FOUND
+Himachal Pradesh,HP85,RLA Shillai,,,,NOT_FOUND
+Himachal Pradesh,HP86,RLA Dharampur,,,,NOT_FOUND
+Himachal Pradesh,HP87,RLA Thunag,,,,NOT_FOUND
+Himachal Pradesh,HP88,RLA Fathepur,,,,NOT_FOUND
+Himachal Pradesh,HP89,RLA Jhandutta,,,,NOT_FOUND
+Himachal Pradesh,HP9,RLA Theog,,,,NOT_FOUND
+Himachal Pradesh,HP90,RLA Shahpur,,,,NOT_FOUND
+Himachal Pradesh,HP91,RLA Shri Naina Devi Ji Swarghat,,,,NOT_FOUND
+Himachal Pradesh,HP92,RTO Rampur,31.5091373,77.7709741,"Rampur, Shimla, Himachal Pradesh, India",LOCALITY_PROXY
+Himachal Pradesh,HP93,RTO Baddi(Nalagarh),30.9274247,76.7932011,"CHC, Baddi, NH105, Baddi, Solan, Himachal Pradesh, 174103, India",LOCALITY_PROXY
+Himachal Pradesh,HP94,RLA Nagrota Bagwan,,,,NOT_FOUND
+Himachal Pradesh,HP95,RLA Kumarsain,,,,NOT_FOUND
+Himachal Pradesh,HP96,RLA Dheera,,,,NOT_FOUND
+Himachal Pradesh,HP97,RLA Indora,,,,NOT_FOUND
+Himachal Pradesh,HP98,RLA Kasauli,,,,NOT_FOUND
+Himachal Pradesh,HP99,RLA Kotkhai,,,,NOT_FOUND
+Jammu And Kashmir,JK1,Srinagar RTO,34.0747444,74.8204443,"Srinagar, Srinagar (South), Srinagar, Jammu and Kashmir, 190001, India",LOCALITY_PROXY
+Jammu And Kashmir,JK11,Rajouri ARTO,,,,NOT_FOUND
+Jammu And Kashmir,JK12,Poonch ARTO,,,,NOT_FOUND
+Jammu And Kashmir,JK13,Pulwama ARTO,,,,NOT_FOUND
+Jammu And Kashmir,JK14,Udhampur ARTO,,,,NOT_FOUND
+Jammu And Kashmir,JK15,Bandipora ARTO,,,,NOT_FOUND
+Jammu And Kashmir,JK16,Ganderbal ARTO,,,,NOT_FOUND
+Jammu And Kashmir,JK17,Kishtwar ARTO,,,,NOT_FOUND
+Jammu And Kashmir,JK18,Kulgam ARTO,,,,NOT_FOUND
+Jammu And Kashmir,JK19,Ramban ARTO,,,,NOT_FOUND
+Jammu And Kashmir,JK2,Jammu RTO,32.7185614,74.8580917,"Jammu, Jammu district, Jammu and Kashmir, 180001, India",LOCALITY_PROXY
+Jammu And Kashmir,JK20,Reasi ARTO,,,,NOT_FOUND
+Jammu And Kashmir,JK21,Samba ARTO,,,,NOT_FOUND
+Jammu And Kashmir,JK22,Shopian ARTO,,,,NOT_FOUND
+Jammu And Kashmir,JK3,Anantnag ARTO,,,,NOT_FOUND
+Jammu And Kashmir,JK4,Budgam ARTO,,,,NOT_FOUND
+Jammu And Kashmir,JK5,Baramulla ARTO,,,,NOT_FOUND
+Jammu And Kashmir,JK6,Doda ARTO,,,,NOT_FOUND
+Jammu And Kashmir,JK8,Kathua RTO,32.3765524,75.5243044,"Kathua, Kathua district, Jammu and Kashmir, 184101, India",LOCALITY_PROXY
+Jammu And Kashmir,JK9,Kupwara ARTO,,,,NOT_FOUND
+Jharkhand,JH1,Ranchi,23.3700501,85.3250387,"Ranchi, Kanke, Ranchi, Jharkhand, 834001, India",LOCALITY_PROXY
+Jharkhand,JH10,Dhanbad,23.7952809,86.4309638,"Dhanbad, Dhanbad-Cum-Kenduadih-Cum-Jagata, Dhanbad, Jharkhand, 826001, India",LOCALITY_PROXY
+Jharkhand,JH11,Giridih,24.3314546,86.1548117,"Giridih, Jharkhand, India",LOCALITY_PROXY
+Jharkhand,JH12,Koderma,24.4931239,85.5560811,"Koderma, Kodarma, Jharkhand, India",LOCALITY_PROXY
+Jharkhand,JH13,Chatra,24.1062316,84.8623379,"Chatra, Jharkhand, India",LOCALITY_PROXY
+Jharkhand,JH14,Garhwa,24.053577,83.6526818,"Garhwa, Jharkhand, India",LOCALITY_PROXY
+Jharkhand,JH15,Deoghar,24.4898318,86.6990182,"Deoghar, Jharkhand, 814112, India",LOCALITY_PROXY
+Jharkhand,JH16,Pakur,24.5325908,87.593232,"Pakur, Jharkhand, India",LOCALITY_PROXY
+Jharkhand,JH17,Godda,24.8645886,87.2984838,"Godda, Jharkhand, India",LOCALITY_PROXY
+Jharkhand,JH18,Sahebganj,25.0320437,87.691764,"Sahibganj, Jharkhand, India",LOCALITY_PROXY
+Jharkhand,JH19,Latehar,23.6880057,84.4969551,"Latehar, Jharkhand, India",LOCALITY_PROXY
+Jharkhand,JH2,Hazaribag,23.9924352,85.3616252,"Hazaribagh, Jharkhand, 825301, India",LOCALITY_PROXY
+Jharkhand,JH20,Simdega,22.5904573,84.5464805,"Simdega, Jharkhand, India",LOCALITY_PROXY
+Jharkhand,JH21,Jamtara,23.9801639,86.9243637,"Jamtara, Jharkhand, India",LOCALITY_PROXY
+Jharkhand,JH22,Saraikela-Kharsawan,22.7464225,85.9168929,"Saraikela, Seraikela-Kharsawan, Jharkhand, 833219, India",LOCALITY_PROXY
+Jharkhand,JH23,Khunti,22.9281801,85.2814475,"Khunti, Jharkhand, India",LOCALITY_PROXY
+Jharkhand,JH24,Ramgarh,23.693479,85.5215989,"Ramgarh, Jharkhand, India",LOCALITY_PROXY
+Jharkhand,JH3,Palamu,24.2212983,84.1725565,"Palamu, Jharkhand, India",LOCALITY_PROXY
+Jharkhand,JH4,DTO Office Dumka,24.2677937,87.2485495,"Dumka, Sun Shine Gali, Dumka, Jharkhand, 814101, India",LOCALITY_PROXY
+Jharkhand,JH5,East Singhbhum (Jamshedpur),22.7768816,86.1853631,"State Bank of India, Gouri Shankar Road, Patna colony, Jamshedpur, Golmuri-Cum-Jugsalai, East Singhbhum, Jharkhand, 831006, India",LOCALITY_PROXY
+Jharkhand,JH6,West Singhbhum (Chaibasa),22.5465466,85.8055394,"State Bank of India, NH20, Mādkāmhātu, Chaibasa, West Singhbhum, Jharkhand, 833201, India",LOCALITY_PROXY
+Jharkhand,JH7,Gumla,23.1603759,84.4599565,"Gumla, Jharkhand, India",LOCALITY_PROXY
+Jharkhand,JH8,Lohardaga,23.4770044,84.6986684,"Lohardaga, Jharkhand, India",LOCALITY_PROXY
+Jharkhand,JH9,Bokaro,23.6991279,85.9910689,"Bokaro, Jharkhand, India",LOCALITY_PROXY
+Karnataka,KA1,Bengaluru Central RTO,12.9730088,77.5804711,"State Bank of India, Kempegowda Road, Balepet, Chikkapete, Chickpete, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560009, India",LOCALITY_PROXY
+Karnataka,KA10,Chamarajanagar RTO,11.9544201,77.1069086,"Chamarajanagar, Karnataka, India",LOCALITY_PROXY
+Karnataka,KA11,Mandya RTO,12.6368939,76.7275477,"Mandya, Karnataka, India",LOCALITY_PROXY
+Karnataka,KA12,Madikeri RTO,12.42149,75.7387543,"Madikeri, Madikeri taluku, Kodagu, Karnataka, 571201, India",LOCALITY_PROXY
+Karnataka,KA13,Hassan RTO,13.0301852,76.1744968,"Hassan, Karnataka, India",LOCALITY_PROXY
+Karnataka,KA14,Shimoga RTO,14.0556503,75.2380553,"Shimoga, Karnataka, India",LOCALITY_PROXY
+Karnataka,KA15,Sagar ARTO,,,,NOT_FOUND
+Karnataka,KA16,Chitradurga RTO,14.3049174,76.5296667,"Chitradurga, Karnataka, India",LOCALITY_PROXY
+Karnataka,KA17,Davanagere RTO,14.2558835,75.8303421,"Davanagere, Karnataka, India",LOCALITY_PROXY
+Karnataka,KA18,Chikamanglur RTO,,,,NOT_FOUND
+Karnataka,KA19,Mangalore RTO,12.8698247,74.8430125,"Mangaluru, Mangaluru taluk, Dakshina Kannada, Karnataka, 575001, India",LOCALITY_PROXY
+Karnataka,KA2,Bengaluru West RTO,13.0222347,77.5671832,"Indian Institute of Science, CV Raman Road, Malleswaram, Malleshwaram, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560012, India",LOCALITY_PROXY
+Karnataka,KA20,Udupi RTO,13.5269784,74.8731879,"Udupi, Karnataka, India",LOCALITY_PROXY
+Karnataka,KA21,Puttur RTO,12.7632858,75.2018421,"Puttur, Putturu taluk, Dakshina Kannada, Karnataka, 574201, India",LOCALITY_PROXY
+Karnataka,KA22,Regional Transport Office Belagavi,16.1587846,74.888862,"Belagavi, Karnataka, India",LOCALITY_PROXY
+Karnataka,KA23,Chikkodi RTO,16.4265276,74.5861323,"Chikkodi, Chikodi taluk, Belagavi, Karnataka, 591201, India",LOCALITY_PROXY
+Karnataka,KA24,Bailhongal RTO,15.816422,74.8568692,"Bailahongala, Bailahongala taluku, Belagavi, Karnataka, 591102, India",LOCALITY_PROXY
+Karnataka,KA25,Dharwad West RTO,,,,NOT_FOUND
+Karnataka,KA26,Gadag RTO,15.416692,75.6815801,"Gadag, Karnataka, India",LOCALITY_PROXY
+Karnataka,KA27,Haveri RTO,14.7180268,75.3656423,"Haveri, Karnataka, India",LOCALITY_PROXY
+Karnataka,KA28,Bijapur RTO,16.8269911,75.7175387,"Vijayapura, Bijapur Taluk, Vijayapura, Karnataka, 586101, India",LOCALITY_PROXY
+Karnataka,KA29,Bagalkot RTO,16.1793224,75.6999315,"Bagalkot, Station Road, Bagalkote, Bagalakote taluk, Bagalkote, Karnataka, 587103, India",LOCALITY_PROXY
+Karnataka,KA3,Bengaluru East RTO,13.0011462,77.6183453,"Bengaluru East, Kumar Swamy Naidu Road, Lazar Layout, Frazer Town, Pulakeshi Nagar, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560005, India",LOCALITY_PROXY
+Karnataka,KA30,Karwar RTO,14.812189,74.1323413,"Karwar, Karwar taluk, Uttara Kannada, Karnataka, 581301, India",LOCALITY_PROXY
+Karnataka,KA31,Sirsi RTO,14.6192362,74.8388611,"Sirsi, Shirasi Taluk, Uttara Kannada, Karnataka, 581401, India",LOCALITY_PROXY
+Karnataka,KA32,Kalaburagi RTO,17.2408957,76.7697439,"Kalaburagi, Karnataka, India",LOCALITY_PROXY
+Karnataka,KA33,Yadgiri RTO,16.7633571,77.1384994,"Yadgiri, Yadagiri taluku, Yadgir, Karnataka, 585201, India",LOCALITY_PROXY
+Karnataka,KA34,Bellary RTO,15.1430224,76.9173277,"Ballari, Bellary taluk, Ballari, Karnataka, 583101, India",LOCALITY_PROXY
+Karnataka,KA35,Hospet RTO,15.266493,76.3872297,"Hosapete, Hosapete taluk, Vijayanagara, Karnataka, 583201, India",LOCALITY_PROXY
+Karnataka,KA36,Raichur RTO,16.0547194,76.9003647,"Raichur, Karnataka, India",LOCALITY_PROXY
+Karnataka,KA37,Koppal RTO,15.5748238,76.3118494,"Koppal, Karnataka, India",LOCALITY_PROXY
+Karnataka,KA38,Bidar RTO,18.0207297,77.2487204,"Bidar, Karnataka, India",LOCALITY_PROXY
+Karnataka,KA39,Bhalki ARTO,,,,NOT_FOUND
+Karnataka,KA4,Bengaluru North RTO,13.1826245,77.3395681,"Bengaluru North, Karnataka, India",LOCALITY_PROXY
+Karnataka,KA40,Chickaballapur RTO,,,,NOT_FOUND
+Karnataka,KA41,Jnanabharathi RTO,12.93542,77.512177,"Jnanabharathi, Mysore Road, Jnana Bharathi, Jnana Bharathi Ward, Bengaluru West City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560056, India",LOCALITY_PROXY
+Karnataka,KA42,Ramanagar RTO,12.6992524,77.244408,"Government Engineering College, Ramanagar, Bengaluru - Mysuru Road, Ramanagara, Ramanagara taluk, Bengaluru South, Karnataka, 571511, India",LOCALITY_PROXY
+Karnataka,KA43,Devanahalli ARTO,,,,NOT_FOUND
+Karnataka,KA44,Tiptur ARTO,,,,NOT_FOUND
+Karnataka,KA45,Hunsur ARTO,,,,NOT_FOUND
+Karnataka,KA46,Sakaleshpura ARTO,,,,NOT_FOUND
+Karnataka,KA47,Honnavar ARTO,,,,NOT_FOUND
+Karnataka,KA48,Jamkhandi ARTO,,,,NOT_FOUND
+Karnataka,KA49,Gokak ARTO,,,,NOT_FOUND
+Karnataka,KA5,Bengaluru South RTO,12.720006,77.3184199,"Bengaluru South, Karnataka, India",LOCALITY_PROXY
+Karnataka,KA50,Yalahanka RTO,13.1647361,75.9598944,"Yalahanka, Beluru taluk, Hassan, Karnataka, 573216, India",LOCALITY_PROXY
+Karnataka,KA51,Electronic City RTO,12.8436448,77.6686835,"Electronic City, Bangalore South, Bengaluru Urban, Karnataka, 560100, India",LOCALITY_PROXY
+Karnataka,KA52,Nelamangala RTO,13.0979667,77.3945591,"Nelamangala, Nelamangala taluk, Bengaluru North, Karnataka, India",LOCALITY_PROXY
+Karnataka,KA53,Krishnarajapuram RTO,13.0005461,77.6754561,"Krishnarajapuram, Platform Road, Darga Mohalla, K.S. Nissar Ahmed Ward, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560016, India",LOCALITY_PROXY
+Karnataka,KA54,Nagamangala RTO,12.8196077,76.7542189,"Nagamangala, Nagamangala taluk, Mandya, Karnataka, 571432, India",LOCALITY_PROXY
+Karnataka,KA55,Mysuru East RTO,,,,NOT_FOUND
+Karnataka,KA56,Basavakalyan ARTO,,,,NOT_FOUND
+Karnataka,KA59,"Chandapura, Bengaluru RTO",12.8009043,77.7114908,"Chandapura, Tirumagondahalli, Anekal, Bengaluru Urban, Karnataka, 560081, India",LOCALITY_PROXY
+Karnataka,KA6,Tumkur RTO,13.3400771,77.1006208,"Tumakuru, Tumkur taluk, Tumakuru, Karnataka, 572101, India",LOCALITY_PROXY
+Karnataka,KA63,Dharwad East RTO,,,,NOT_FOUND
+Karnataka,KA64,"Madhugiri, Tumakuru ARTO",,,,NOT_FOUND
+Karnataka,KA65,Dandeli ARTO,,,,NOT_FOUND
+Karnataka,KA66,"Tarikere, Chikkamagaluru ARTO",,,,NOT_FOUND
+Karnataka,KA67,Chintamani ARTO,,,,NOT_FOUND
+Karnataka,KA68,Ranibennur ARTO,,,,NOT_FOUND
+Karnataka,KA69,Ramdurga ARTO,,,,NOT_FOUND
+Karnataka,KA7,Kolar RTO,13.1805066,78.2669329,"Kolar, Karnataka, India",LOCALITY_PROXY
+Karnataka,KA70,Bantwala ARTO,,,,NOT_FOUND
+Karnataka,KA71,Athani ARTO,,,,NOT_FOUND
+Karnataka,KA8,K G F ARTO,,,,NOT_FOUND
+Karnataka,KA9,Mysuru West RTO,12.8995971,77.465423,"Bengaluru-Mysuru Expressway, Hemmigepura, Bengaluru West City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560060, India",LOCALITY_PROXY
+Kerala,KL1,Trivandrum RTO,8.4882267,76.947551,"Thiruvananthapuram, Kerala, 695001, India",LOCALITY_PROXY
+Kerala,KL10,Malappuram RTO,11.1065685,76.1101742,"Malappuram, Kerala, India",LOCALITY_PROXY
+Kerala,KL11,Kozhikode RTO,11.2450558,75.7754716,"Kozhikode, Kerala, 673001, India",LOCALITY_PROXY
+Kerala,KL12,Wayanad RTO,11.7151291,76.1271185,"Wayanad, Kerala, India",LOCALITY_PROXY
+Kerala,KL13,Kannur RTO,11.8763836,75.3737973,"Kannur, Kerala, 670004, India",LOCALITY_PROXY
+Kerala,KL14,Kasargode RTO,8.524244,76.8854959,"Thiruvananthapuram–Kasargode Semi High Speed Silver Line Rail Corridor, Salem - Kochi - Kanyakumari Road, Kuzhivila, Karimanal, Thiruvananthapuram, Kerala, 695001, India",LOCALITY_PROXY
+Kerala,KL15,Nationalised Sector(TVPM) RTO,,,,NOT_FOUND
+Kerala,KL16,Attingal RTO,8.6985965,76.8134401,"Attingal, Chirayinkeezhu, Thiruvananthapuram, Kerala, 695101, India",LOCALITY_PROXY
+Kerala,KL17,Muvattupuzha RTO,9.9831493,76.5781613,"Muvattupuzha, Ernakulam, Kerala, 686661, India",LOCALITY_PROXY
+Kerala,KL18,Vadakara RTO,11.593818,75.5872715,"Vadakara, Railway Station Road, Vadakara, Kozhikode, Kerala, 673101, India",LOCALITY_PROXY
+Kerala,KL19,Parassala SRTO,,,,NOT_FOUND
+Kerala,KL2,Kollam RTO,8.8870533,76.5906696,"Kollam, Kerala, 691001, India",LOCALITY_PROXY
+Kerala,KL20,Neyyattinkara SRTO,,,,NOT_FOUND
+Kerala,KL21,Nedumangadu SRTO,,,,NOT_FOUND
+Kerala,KL22,Kazhakuttom SRTO,,,,NOT_FOUND
+Kerala,KL23,Karunagappally SRTO,,,,NOT_FOUND
+Kerala,KL24,Kottarakkara SRTO,,,,NOT_FOUND
+Kerala,KL25,Punalur SRTO,,,,NOT_FOUND
+Kerala,KL26,Adoor SRTO,,,,NOT_FOUND
+Kerala,KL27,Thiruvalla SRTO,,,,NOT_FOUND
+Kerala,KL28,Mallappally SRTO,,,,NOT_FOUND
+Kerala,KL29,Kayamkulam SRTO,,,,NOT_FOUND
+Kerala,KL3,Pathanamthitta RTO,9.2780841,76.9737443,"Pathanamthitta, Kerala, India",LOCALITY_PROXY
+Kerala,KL30,Chengannur SRTO,,,,NOT_FOUND
+Kerala,KL31,Mavelikkara SRTO,,,,NOT_FOUND
+Kerala,KL32,Cherthala SRTO,,,,NOT_FOUND
+Kerala,KL33,Changanacherry SRTO,,,,NOT_FOUND
+Kerala,KL34,Kanjirappally SRTO,,,,NOT_FOUND
+Kerala,KL35,Palai SRTO,9.7105759,76.7016855,"PalaI SRTO Driving Test Area, Moonnani, Palai, Ettumanoor - Erattupetta - Poonjar Road, Moonnani, Idappadi (edappady), Meenachil, Kottayam, Kerala, 686578, India",LOCALITY_PROXY
+Kerala,KL36,Vaikom SRTO,,,,NOT_FOUND
+Kerala,KL37,Vandiperiyar SRTO,,,,NOT_FOUND
+Kerala,KL38,Thodupuzha SRTO,,,,NOT_FOUND
+Kerala,KL39,Tripunithura SRTO,,,,NOT_FOUND
+Kerala,KL4,Alappuzha RTO,9.5003416,76.4123364,"Alappuzha, Kerala, India",LOCALITY_PROXY
+Kerala,KL40,Perumbavur SRTO,,,,NOT_FOUND
+Kerala,KL41,Aluva SRTO,,,,NOT_FOUND
+Kerala,KL42,North Parur SRTO,,,,NOT_FOUND
+Kerala,KL43,Mattancherry SRTO,,,,NOT_FOUND
+Kerala,KL44,Kothamangalam SRTO,,,,NOT_FOUND
+Kerala,KL45,Irinjalakuda SRTO,,,,NOT_FOUND
+Kerala,KL46,Guruvayur SRTO,,,,NOT_FOUND
+Kerala,KL47,Kodungallur SRTO,,,,NOT_FOUND
+Kerala,KL48,Wadakkancherry SRTO,,,,NOT_FOUND
+Kerala,KL49,Alathur SRTO,,,,NOT_FOUND
+Kerala,KL5,Kottayam RTO,9.6287383,76.6455326,"Kottayam, Kerala, India",LOCALITY_PROXY
+Kerala,KL50,Mannarghat SRTO,,,,NOT_FOUND
+Kerala,KL51,Ottappalam SRTO,,,,NOT_FOUND
+Kerala,KL52,Pattambi SRTO,,,,NOT_FOUND
+Kerala,KL53,Perinthalmanna SRTO,,,,NOT_FOUND
+Kerala,KL54,Ponnani SRTO,,,,NOT_FOUND
+Kerala,KL55,Thirur SRTO,,,,NOT_FOUND
+Kerala,KL56,Koilandy SRTO,,,,NOT_FOUND
+Kerala,KL57,Koduvally SRTO,,,,NOT_FOUND
+Kerala,KL58,Thalassery SRTO,,,,NOT_FOUND
+Kerala,KL59,Thaliparamba SRTO,,,,NOT_FOUND
+Kerala,KL6,Idukki RTO,9.8154785,76.9991599,"Idukki, Kerala, India",LOCALITY_PROXY
+Kerala,KL60,Kanhangad SRTO,,,,NOT_FOUND
+Kerala,KL61,Kunnathur SRTO,,,,NOT_FOUND
+Kerala,KL62,Ranni SRTO,,,,NOT_FOUND
+Kerala,KL63,Angamali SRTO,,,,NOT_FOUND
+Kerala,KL64,Chalakkudy SRTO,,,,NOT_FOUND
+Kerala,KL65,Thirurangadi SRTO,,,,NOT_FOUND
+Kerala,KL66,Kuttanadu SRTO,,,,NOT_FOUND
+Kerala,KL67,Uzhavoor SRTO,,,,NOT_FOUND
+Kerala,KL68,Devikulam SRTO,,,,NOT_FOUND
+Kerala,KL69,Udumbanchola SRTO,,,,NOT_FOUND
+Kerala,KL7,Ernakulam RTO,9.9837257,76.2740001,"Ernakulam, Kanayannur, Ernakulam, Kerala, 682035, India",LOCALITY_PROXY
+Kerala,KL70,Chittur SRTO,,,,NOT_FOUND
+Kerala,KL71,Nilambur SRTO,,,,NOT_FOUND
+Kerala,KL72,Mananthavady SRTO,,,,NOT_FOUND
+Kerala,KL73,Sulthanbathery SRTO,,,,NOT_FOUND
+Kerala,KL74,Kattakada SRTO,,,,NOT_FOUND
+Kerala,KL75,Thriprayar SRTO,,,,NOT_FOUND
+Kerala,KL76,Nanmanda SRTO,,,,NOT_FOUND
+Kerala,KL77,Perambra SRTO,,,,NOT_FOUND
+Kerala,KL78,Iritty SRTO,,,,NOT_FOUND
+Kerala,KL79,Vellarikundu SRTO,,,,NOT_FOUND
+Kerala,KL8,Thrissur RTO,10.4786969,76.2736512,"Thrissur, Kerala, India",LOCALITY_PROXY
+Kerala,KL80,Pathanapuram SRTO,,,,NOT_FOUND
+Kerala,KL81,Varkala SRTO,,,,NOT_FOUND
+Kerala,KL82,Chadayamangala SRTO,,,,NOT_FOUND
+Kerala,KL83,Konni SRTO,,,,NOT_FOUND
+Kerala,KL84,Kondotty SRTO,,,,NOT_FOUND
+Kerala,KL85,Ramanattukara (Feroke) SRTO,,,,NOT_FOUND
+Kerala,KL86,Payyannur SRTO,,,,NOT_FOUND
+Kerala,KL9,Palakkad RTO,10.7873692,76.4742172,"Palakkad, Kerala, India",LOCALITY_PROXY
+Ladakh,LA1,Kargil ARTO,34.5403078,76.151197,"ARTO Kargil, NH1, Barkchan, Brok Khar, Kargil tehsil, Kargil district, Ladakh, 194103, India",LOCALITY_PROXY
+Ladakh,LA2,Leh ARTO,,,,NOT_FOUND
+Lakshadweep,LD1,Kavaratti,10.5672203,72.6394636,"Kavaratti, Lakshadweep, 262240, India",LOCALITY_PROXY
+Lakshadweep,LD2,Agatti,10.9478981,72.3177271,"Agatti, Lakshadweep, India",LOCALITY_PROXY
+Lakshadweep,LD3,Amini,11.123865,72.7233235,"Amini, Lakshadweep, India",LOCALITY_PROXY
+Lakshadweep,LD4,Androth,10.8132489,73.6804621,"Androth Island, Andrott, Lakshadweep, India",LOCALITY_PROXY
+Lakshadweep,LD5,Chetlat,11.693815,72.7134444,"Chetlat, Lakshadweep, India",LOCALITY_PROXY
+Lakshadweep,LD6,Kadmat,11.219255,72.7751186,"Kadmat, Lakshadweep, India",LOCALITY_PROXY
+Lakshadweep,LD7,Kalpeni,10.07259,73.6436319,"Kalpeni, Lakshadweep, India",LOCALITY_PROXY
+Lakshadweep,LD8,Kiltan,11.482725,73.0063495,"Kiltan, Lakshadweep, India",LOCALITY_PROXY
+Lakshadweep,LD9,Minicoy,8.295235,73.0648394,"Minicoy, Lakshadweep, 682559, India",LOCALITY_PROXY
+Madhya Pradesh,MP10,Khargone ARTO,,,,NOT_FOUND
+Madhya Pradesh,MP11,Dhar ARTO,,,,NOT_FOUND
+Madhya Pradesh,MP12,Khandwa ARTO,,,,NOT_FOUND
+Madhya Pradesh,MP13,Ujjain RTO,23.1885131,75.7716562,"Ujjain, Ujjain NagarTahsil, Ujjain, Madhya Pradesh, 456001, India",LOCALITY_PROXY
+Madhya Pradesh,MP14,Mandsaur ARTO,,,,NOT_FOUND
+Madhya Pradesh,MP15,Sagar RTO,23.8083076,78.758254,"Sagar, Madhya Pradesh, India",LOCALITY_PROXY
+Madhya Pradesh,MP16,Chhatarpur ARTO,,,,NOT_FOUND
+Madhya Pradesh,MP17,Rewa RTO,24.7560846,81.3810574,"Rewa, Madhya Pradesh, India",LOCALITY_PROXY
+Madhya Pradesh,MP18,Shahdol RTO,23.3002343,81.364771,"Shahdol, Madhya Pradesh, India",LOCALITY_PROXY
+Madhya Pradesh,MP19,Satna ARTO,,,,NOT_FOUND
+Madhya Pradesh,MP20,Jabalpur RTO,23.1701522,79.9324505,"Jabalpur, Ranjhi Tahsil, Jabalpur, Madhya Pradesh, India",LOCALITY_PROXY
+Madhya Pradesh,MP21,Katni ARTO,,,,NOT_FOUND
+Madhya Pradesh,MP22,Seoni ARTO,,,,NOT_FOUND
+Madhya Pradesh,MP28,Chhindwara ARTO,,,,NOT_FOUND
+Madhya Pradesh,MP30,Bhind DTO,26.3518828,78.6863189,"Bhind, Madhya Pradesh, India",LOCALITY_PROXY
+Madhya Pradesh,MP31,Sheopur DTO,25.7499267,76.9212945,"Sheopur, Madhya Pradesh, India",LOCALITY_PROXY
+Madhya Pradesh,MP32,Datia DTO,25.9182947,78.6644962,"Datia, Madhya Pradesh, India",LOCALITY_PROXY
+Madhya Pradesh,MP33,Shivpuri DTO,25.3741215,77.8278866,"Shivpuri, Madhya Pradesh, India",LOCALITY_PROXY
+Madhya Pradesh,MP34,Damoh DTO,23.7981005,79.5419356,"Damoh, Madhya Pradesh, India",LOCALITY_PROXY
+Madhya Pradesh,MP35,Panna DTO,24.4498931,80.1462723,"Panna, Madhya Pradesh, India",LOCALITY_PROXY
+Madhya Pradesh,MP36,Tikamgarh DTO,24.8552105,79.0472546,"Tikamgarh, Madhya Pradesh, India",LOCALITY_PROXY
+Madhya Pradesh,MP37,Sehore DTO,23.1150041,77.0665356,"Sehore, Madhya Pradesh, India",LOCALITY_PROXY
+Madhya Pradesh,MP38,Raisen DTO,23.2675909,78.1727134,"Raisen, Madhya Pradesh, India",LOCALITY_PROXY
+Madhya Pradesh,MP39,Rajgarh DTO,23.8716707,76.7744703,"Rajgarh, Madhya Pradesh, India",LOCALITY_PROXY
+Madhya Pradesh,MP4,Bhopal RTO,23.2584857,77.401989,"Bhopal, Huzur Tahsil, Bhopal, Madhya Pradesh, 462001, India",LOCALITY_PROXY
+Madhya Pradesh,MP40,Vidisha DTO,23.8463004,77.8370209,"Vidisha, Madhya Pradesh, India",LOCALITY_PROXY
+Madhya Pradesh,MP41,Dewas DTO,22.8057498,76.2940408,"Dewas, Madhya Pradesh, India",LOCALITY_PROXY
+Madhya Pradesh,MP42,Shajapur DTO,23.4171002,76.6074794,"Shajapur, Madhya Pradesh, India",LOCALITY_PROXY
+Madhya Pradesh,MP43,Ratlam DTO,23.50222,74.9551534,"Ratlam, Madhya Pradesh, India",LOCALITY_PROXY
+Madhya Pradesh,MP44,Neemuch DTO,24.6305517,75.1829,"Neemuch, Madhya Pradesh, India",LOCALITY_PROXY
+Madhya Pradesh,MP45,Jhabua DTO,22.8869652,74.7243249,"Jhabua, Madhya Pradesh, India",LOCALITY_PROXY
+Madhya Pradesh,MP46,Badwani DTO,18.8240919,76.7136454,"Badwani, Gangakhed, Parbhani, Maharashtra, 431514, India",LOCALITY_PROXY
+Madhya Pradesh,MP47,Harda DTO,22.2427973,77.1179173,"Harda, Madhya Pradesh, India",LOCALITY_PROXY
+Madhya Pradesh,MP48,Betul DTO,21.8797472,77.8753651,"Betul, Madhya Pradesh, India",LOCALITY_PROXY
+Madhya Pradesh,MP49,Narsinghpur DTO,22.934556,79.0867849,"Narsinghpur, Madhya Pradesh, India",LOCALITY_PROXY
+Madhya Pradesh,MP5,Hosangabad DTO,22.7545538,77.7198249,"Narmadapuram, Narmadapuram Tahsil, Narmadapuram, Madhya Pradesh, 461001, India",LOCALITY_PROXY
+Madhya Pradesh,MP50,Balaghat DTO,21.8611589,80.3237105,"Balaghat, Madhya Pradesh, India",LOCALITY_PROXY
+Madhya Pradesh,MP51,Mandla DTO,22.6871074,80.5816341,"Mandla, Madhya Pradesh, India",LOCALITY_PROXY
+Madhya Pradesh,MP52,Dindori DTO,22.9070871,80.8846924,"Dindori, Madhya Pradesh, India",LOCALITY_PROXY
+Madhya Pradesh,MP53,Sidhi DTO,24.2112687,81.7000415,"Sidhi, Madhya Pradesh, India",LOCALITY_PROXY
+Madhya Pradesh,MP54,Umaria DTO,23.6431837,80.9419078,"Umaria, Madhya Pradesh, India",LOCALITY_PROXY
+Madhya Pradesh,MP6,Morena DTO,26.3849794,77.8612721,"Morena, Madhya Pradesh, India",LOCALITY_PROXY
+Madhya Pradesh,MP65,Anuppur DTO,23.0346179,81.7510255,"Anuppur, Madhya Pradesh, India",LOCALITY_PROXY
+Madhya Pradesh,MP66,Singroli DTO,,,,NOT_FOUND
+Madhya Pradesh,MP67,Ashoknagar DTO,24.6186095,77.8786983,"Ashoknagar, Madhya Pradesh, India",LOCALITY_PROXY
+Madhya Pradesh,MP68,Burhanpur DTO,21.334867,76.3708803,"Burhanpur, Madhya Pradesh, India",LOCALITY_PROXY
+Madhya Pradesh,MP69,Alirajpur DTO,22.2859525,74.3545628,"Alirajpur, Madhya Pradesh, India",LOCALITY_PROXY
+Madhya Pradesh,MP7,Gwalior RTO,26.2037247,78.1573628,"Gwalior, Gird Tahsil, Gwalior, Madhya Pradesh, 474001, India",LOCALITY_PROXY
+Madhya Pradesh,MP70,Agar Malwa RTO,23.935092,76.1449595,"Agar Malwa, Madhya Pradesh, India",LOCALITY_PROXY
+Madhya Pradesh,MP71,Niwari DTO,25.3123152,78.667564,"Niwari, Madhya Pradesh, India",LOCALITY_PROXY
+Madhya Pradesh,MP8,Guna DTO,24.5001772,77.2600959,"Guna, Madhya Pradesh, India",LOCALITY_PROXY
+Madhya Pradesh,MP9,Indore RTO,22.7203616,75.8681996,"Indore, Juni Indore Tahsil, Indore, Madhya Pradesh, 452001, India",LOCALITY_PROXY
+Maharashtra,MH1,Mumbai (Central),18.9695855,72.8193152,"Mumbai Central, J Boman Behram Marg, Tardeo, E Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400004, India",LOCALITY_PROXY
+Maharashtra,MH10,Sangli,17.1726928,74.5867654,"Sangli, Maharashtra, India",LOCALITY_PROXY
+Maharashtra,MH11,RTO Satara,17.6361289,74.2982781,"Satara, Maharashtra, India",LOCALITY_PROXY
+Maharashtra,MH12,Pune,18.5213738,73.8545071,"Pune, Pune City Subdistrict, Pune, Maharashtra, 411001, India",LOCALITY_PROXY
+Maharashtra,MH13,RTO Solapur,17.8499067,75.2763203,"Solapur, Maharashtra, India",LOCALITY_PROXY
+Maharashtra,MH14,RTO Pimpri Chinchwad,18.6279288,73.8009829,"Pimpri-Chinchwad, Haveli Subdistrict, Pune, Maharashtra, 411089, India",LOCALITY_PROXY
+Maharashtra,MH15,Nashik,20.0112475,73.7902364,"Nashik, Nashik Subdistrict, Nashik, Maharashtra, 422001, India",LOCALITY_PROXY
+Maharashtra,MH16,RTO Ahilyanagar,19.092952,74.7493451,"Ahilyanagar, Nagar Subdistrict, Ahilyanagar District, Maharashtra, 414001, India",LOCALITY_PROXY
+Maharashtra,MH17,Srirampur,22.7549951,88.3416672,"Serampore, Greater Kolkata, Serampur Uttarpara, Hooghly, West Bengal, 712201, India",LOCALITY_PROXY
+Maharashtra,MH18,Dhule,21.1305215,74.4900614,"Dhule, Maharashtra, India",LOCALITY_PROXY
+Maharashtra,MH19,RTO Jalgaon,20.8428827,75.5261246,"Jalgaon, Maharashtra, India",LOCALITY_PROXY
+Maharashtra,MH2,Mumbai (West),19.1146623,72.8390248,"New India Park, Andheri West, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400053, India",LOCALITY_PROXY
+Maharashtra,MH20,Chhatrapati Sambhajinagar,19.877263,75.3390241,"Chhatrapati Sambhajinagar, Maharashtra, 431002, India",LOCALITY_PROXY
+Maharashtra,MH21,Jalana,19.6781581,75.8182272,"Jalna Beed Road, Shevga pati, Ambad, Jalna, Maharashtra, India",LOCALITY_PROXY
+Maharashtra,MH22,Parbhani,19.2901981,76.6026443,"Parbhani, Maharashtra, India",LOCALITY_PROXY
+Maharashtra,MH23,Beed,18.9918442,75.909784,"Beed, Maharashtra, India",LOCALITY_PROXY
+Maharashtra,MH24,RTO Latur,18.3553347,76.7548997,"Latur, Maharashtra, India",LOCALITY_PROXY
+Maharashtra,MH25,Dharashiv,18.169844,76.1179632,"Dharashiv, Maharashtra, India",LOCALITY_PROXY
+Maharashtra,MH26,Nanded,19.0942729,77.4832628,"Nanded, Maharashtra, India",LOCALITY_PROXY
+Maharashtra,MH27,Amrawati,25.3005017,82.9752326,"My (Ashwani Kumar Ojha) House, B38/55-40      , C/O :  Shrimati Amrawati Ojha, Manduadih Flyover, Banaras Ghats, Bhullanpur, Varanasi, Sadar, Varanasi, Uttar Pradesh, 221010, India",LOCALITY_PROXY
+Maharashtra,MH28,Buldhana,20.562845,76.4086986,"Buldhana, Maharashtra, India",LOCALITY_PROXY
+Maharashtra,MH29,Yawatmal,20.6343433,77.8496446,"Amravati Yawatmal Road, Shiwani, Rasulpur, Nandgaon-Khandeshwar, Amravati, Maharashtra, 444708, India",LOCALITY_PROXY
+Maharashtra,MH3,Mumbai (East),19.0592671,72.861326,"Securities Exchange Board of India, mumbai, Bandra Kurla Complex Road, Sant Dnyaneshwar Nagar, Bandra Kurla Complex, H/E Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400051, India",LOCALITY_PROXY
+Maharashtra,MH30,RTO Akola,20.7618122,77.1921157,"Akola, Maharashtra, India",LOCALITY_PROXY
+Maharashtra,MH31,Nagpur (U),21.043301,74.4348299,"Nagpur U, Sakri Taluka, Dhule, Maharashtra, India",LOCALITY_PROXY
+Maharashtra,MH32,Wardha,20.8256231,78.6131455,"Wardha, Maharashtra, India",LOCALITY_PROXY
+Maharashtra,MH33,Gadchiroli,19.7590704,80.1622807,"Gadchiroli, Maharashtra, India",LOCALITY_PROXY
+Maharashtra,MH34,RTO Chandrapur,20.0967555,79.5045475,"Chandrapur, Maharashtra, India",LOCALITY_PROXY
+Maharashtra,MH35,Gondhia,,,,NOT_FOUND
+Maharashtra,MH36,Bhandara,21.1225869,79.794509,"Bhandara, Maharashtra, India",LOCALITY_PROXY
+Maharashtra,MH37,Washim,20.2874178,77.2369655,"Washim, Maharashtra, India",LOCALITY_PROXY
+Maharashtra,MH38,"DY Regional Transport Office, Hingoli",,,,NOT_FOUND
+Maharashtra,MH39,Nandurbar,21.5141622,74.5405513,"Nandurbar, Maharashtra, India",LOCALITY_PROXY
+Maharashtra,MH4,Thane,19.3653598,73.3685437,"Thane, Maharashtra, India",LOCALITY_PROXY
+Maharashtra,MH40,Nagpur (Rural),21.138207,78.8107311,"Nagpur Rural Taluka, Nagpur, Maharashtra, India",LOCALITY_PROXY
+Maharashtra,MH41,Malegaon,20.5576062,74.5246514,"Malegaon, Malegaon Taluka, Nashik, Maharashtra, 423200, India",LOCALITY_PROXY
+Maharashtra,MH42,Baramati,18.2198538,74.4534054,"Baramati, Pune, Maharashtra, India",LOCALITY_PROXY
+Maharashtra,MH43,Vashi (New Mumbai),19.0853131,73.0075398,"Healing Hands Clinic - Vashi, New Mumbai, Unit no 18 at Palm Beach Galleria, 1st Floor, Palm Beach Marg, Vashi, Navi Mumbai, Thane Subdistrict, Thane, Maharashtra, 400703, India",LOCALITY_PROXY
+Maharashtra,MH44,Ambejogai,18.7048606,76.4202757,"Ambejogai, Beed, Maharashtra, India",LOCALITY_PROXY
+Maharashtra,MH45,Akluj,17.8930069,75.0204482,"Akluj, Malshiras, Solapur, Maharashtra, 413101, India",LOCALITY_PROXY
+Maharashtra,MH46,Panvel,18.9895249,73.1221935,"Panvel, Panvel Subdistrict, Raigad, Maharashtra, India",LOCALITY_PROXY
+Maharashtra,MH47,R.T.O.Borivali,,,,NOT_FOUND
+Maharashtra,MH48,Vasai,19.3428238,72.805441,"Vasai, Pachu Bandar, Vasai-Virar, Vasai Subdistrict, Palghar, Maharashtra, 401200, India",LOCALITY_PROXY
+Maharashtra,MH49,Nagpur (East),21.1634789,79.1377335,"Regional Transport Office Nagpur (East), Inner Ring Road Flyover, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440017, India",LOCALITY_PROXY
+Maharashtra,MH5,Kalyan,19.2396742,73.1366482,"Kalyan, Ambivali, Kalyan-Dombivli, Kalyan Subdistrict, Thane, Maharashtra, 421102, India",LOCALITY_PROXY
+Maharashtra,MH50,Karad,17.2852127,74.1822147,"Karad, Satara, Maharashtra, 415100, India",LOCALITY_PROXY
+Maharashtra,MH51,Ichalkaranji,16.6959348,74.4555755,"Ichalkaranji, Hatkanangle, Kolhapur, Maharashtra, 416115, India",LOCALITY_PROXY
+Maharashtra,MH52,Chalisgaon,20.5023656,74.96557,"Chalisgaon, Jalgaon, Maharashtra, India",LOCALITY_PROXY
+Maharashtra,MH53,Phaltan,17.9579342,74.4142354,"Phaltan, Satara, Maharashtra, India",LOCALITY_PROXY
+Maharashtra,MH54,Bhadgaon,20.6602531,75.1304938,"Bhadgaon, Jalgaon, Maharashtra, India",LOCALITY_PROXY
+Maharashtra,MH55,Udgir,18.3921349,77.1196118,"Udgir, Latur, Maharashtra, 413517, India",LOCALITY_PROXY
+Maharashtra,MH56,Khamgaon,20.6502239,76.5591868,"Khamgaon, Buldhana, Maharashtra, India",LOCALITY_PROXY
+Maharashtra,MH57,Vaijapur,19.9489045,74.8332477,"Vaijapur, Chhatrapati Sambhajinagar, Maharashtra, India",LOCALITY_PROXY
+Maharashtra,MH58,"DY.Regional Transport Office,Mira Bhayandar",,,,NOT_FOUND
+Maharashtra,MH6,Pen (Raigad),18.7107458,73.0494549,"State Bank of India, Alibag Road, Vadkhal, Pen Taluka, Raigad, Maharashtra, 402118, India",LOCALITY_PROXY
+Maharashtra,MH7,Sindhudurg(Kudal),16.1121524,73.701177,"Oros Head Post Office, NH66, Oros, Kudal Taluka, Sindhudurg, Maharashtra, 416628, India",LOCALITY_PROXY
+Maharashtra,MH8,DY RTO Ratnagiri,,,,NOT_FOUND
+Maharashtra,MH9,Kolhapur,16.7028412,74.2405329,"Kolhapur, Karvir, Kolhapur, Maharashtra, 416003, India",LOCALITY_PROXY
+Manipur,MN1,Imphal West,24.7590802,93.8617365,"Imphal West, Manipur, India",LOCALITY_PROXY
+Manipur,MN10,Tamenglong,24.9858596,93.5039967,"Tamenglong, Tamenglong Subdivision, Tamenglong district, Manipur, 795141, India",LOCALITY_PROXY
+Manipur,MN13,"DTO, Kakching",24.4974827,93.9835543,"Kakching, Kakching subdivision, Kakching district, Manipur, 795103, India",LOCALITY_PROXY
+Manipur,MN14,"DTO, Jiribam",24.8023996,93.1165145,"Jiribam, NH37, Gularthol, Jiribam district, Manipur, 788104, India",LOCALITY_PROXY
+Manipur,MN2,Churachandpur,24.3468839,93.6994143,"Churachandpur, Churachandpur Subdivision, Churachandpur district, Manipur, 795128, India",LOCALITY_PROXY
+Manipur,MN4,Thoubal,24.6386954,93.996871,"Thoubal, Thoubal Subdivision, Thoubal district, Manipur, 795138, India",LOCALITY_PROXY
+Manipur,MN5,Bishnupur,24.6267287,93.7600454,"Bishnupur, Nambol block, Bishnupur block, Bishnupur district, Manipur, 795126, India",LOCALITY_PROXY
+Manipur,MN6,Imphal East,24.8326698,94.0168859,"Imphal East, Manipur, India",LOCALITY_PROXY
+Manipur,MN8,Senapati,25.3933697,94.1501773,"Senapati, Manipur, India",LOCALITY_PROXY
+Manipur,MN9,Chandel,24.3312009,94.0011081,"Chandel, Chandel subdivision, Chandel district, Manipur, 795127, India",LOCALITY_PROXY
+Meghalaya,ML10,Nongpoh,25.8989839,91.8812907,"Nongpoh, Umling, Ri-Bhoi, Meghalaya, 793102, India",LOCALITY_PROXY
+Meghalaya,ML11,Khliehriat,25.2453874,92.3194771,"Khliehriat, East Jaintia Hills, Meghalaya, India",LOCALITY_PROXY
+Meghalaya,ML12,Mawkyrwat,25.3856983,91.3460148,"Mawkyrwat, South West Khasi Hills, Meghalaya, India",LOCALITY_PROXY
+Meghalaya,ML13,Resubelpara,25.889284,90.5853712,"Resubelpara, North Garo Hills, Meghalaya, India",LOCALITY_PROXY
+Meghalaya,ML14,Ampati,25.4704958,89.9367062,"Ampati, Betasing, South West Garo Hills, Meghalaya, 794115, India",LOCALITY_PROXY
+Meghalaya,ML15,Mairang,25.6647184,91.6395501,"Mairang, Eastern West Khasi Hills, Meghalaya, 793120, India",LOCALITY_PROXY
+Meghalaya,ML4,Jowai,25.4434703,92.1973181,"Jowai, Thadlaskein, West Jaintia Hills, Meghalaya, 793150, India",LOCALITY_PROXY
+Meghalaya,ML5,Shillong,25.5759931,91.8827872,"Shillong, East Khasi Hills, Meghalaya, 793001, India",LOCALITY_PROXY
+Meghalaya,ML6,Nongstoin,25.5726394,91.2540803,"Nongstoin, West Khasi Hills, Meghalaya, 793119, India",LOCALITY_PROXY
+Meghalaya,ML7,Williamnagar,25.506085,90.60381,"Williamnagar, Samanda, East Garo Hills, Meghalaya, India",LOCALITY_PROXY
+Meghalaya,ML8,Tura,25.5125616,90.2171526,"Tura, Gambegre, West Garo Hills, Meghalaya, 794001, India",LOCALITY_PROXY
+Meghalaya,ML9,Baghmara,25.3610902,90.6434347,"Baghmara, South Garo Hills, Meghalaya, 794102, India",LOCALITY_PROXY
+Mizoram,MZ1,Aizawl DTO,23.7277631,92.7179947,"Aizawl, Tlangnuam, Aizawl, Mizoram, 796190, India",LOCALITY_PROXY
+Mizoram,MZ10,Khawzawl,23.4877894,93.1402943,"Khawzawl, Mizoram, 796310, India",LOCALITY_PROXY
+Mizoram,MZ11,Hnahthial,22.9663656,93.0102645,"Hnahthial, Mizoram, India",LOCALITY_PROXY
+Mizoram,MZ2,Lunglei,22.9519972,92.6336207,"Lunglei, Mizoram, India",LOCALITY_PROXY
+Mizoram,MZ3,Saiha,22.2876724,93.01336,"Saiha, Mizoram, India",LOCALITY_PROXY
+Mizoram,MZ4,Champhai,23.6317319,93.3493185,"Champhai, Champhai district, Mizoram, 796321, India",LOCALITY_PROXY
+Mizoram,MZ5,Kolasib,24.1905469,92.7136595,"Kolasib, Mizoram, India",LOCALITY_PROXY
+Mizoram,MZ6,Serchhip,23.3052514,92.8455124,"Serchhip, Mizoram, India",LOCALITY_PROXY
+Mizoram,MZ7,Lawngtlai,22.3913377,92.7397189,"Lawngtlai, Mizoram, India",LOCALITY_PROXY
+Mizoram,MZ8,Mamit,23.7564387,92.4515374,"Mamit, Mizoram, India",LOCALITY_PROXY
+Mizoram,MZ9,Saitual,23.8128569,92.9727975,"Saitual, Mizoram, India",LOCALITY_PROXY
+Nagaland,NL1,Kohima RTO,25.6618755,94.1019156,"Kohima, Kohima Sadar, Kohima, Nagaland, 797001, India",LOCALITY_PROXY
+Nagaland,NL2,Mokokchung RTO,26.4795861,94.5105275,"Mokokchung, Nagaland, India",LOCALITY_PROXY
+Nagaland,NL7,Dimapur DTO,25.9041378,93.7177609,"Dimapur, Nagaland, India",LOCALITY_PROXY
+Odisha,OD1,RTO Baleshwar,21.5197916,86.8790638,"Baleshwar, Odisha, India",LOCALITY_PROXY
+Odisha,OD10,RTO Koraput,18.7232023,82.6100596,"Koraput, Odisha, India",LOCALITY_PROXY
+Odisha,OD11,RTO Mayurbhanj,21.9156338,86.3961824,"Mayurbhanj, Odisha, India",LOCALITY_PROXY
+Odisha,OD111,ARTO Rairangpur,,,,NOT_FOUND
+Odisha,OD12,RTO Kandhamala,,,,NOT_FOUND
+Odisha,OD13,RTO Puri,19.8076083,85.8252538,"Puri, Puri (M), Puri, Odisha, 752001, India",LOCALITY_PROXY
+Odisha,OD14,RTO Raurkela,22.214285,84.8724369,"Raurkela (M), Sundargarh, Odisha, India",LOCALITY_PROXY
+Odisha,OD15,RTO Sambalpur,21.5570606,84.1528515,"Sambalpur, Odisha, India",LOCALITY_PROXY
+Odisha,OD16,RTO Sundaragada,,,,NOT_FOUND
+Odisha,OD17,RTO Baragada,21.2319922,83.5652737,"Bargarh, Odisha, India",LOCALITY_PROXY
+Odisha,OD18,RTO Rayagada,19.4426698,83.5873053,"Rayagada, Odisha, India",LOCALITY_PROXY
+Odisha,OD19,RTO Anugola,20.8010862,85.1402061,"Sambalpur Kataka Highway, Banarpal, Angul, Odisha, 759145, India",LOCALITY_PROXY
+Odisha,OD2,RTO Bhubaneswar,20.2602964,85.8394521,"Bhubaneswar, Bhubaneswar Municipal Corporation, Bhubaneswar (M.Corp.), Khordha, Odisha, 751001, India",LOCALITY_PROXY
+Odisha,OD20,RTO Gajapati,19.1966026,84.1930634,"Gajapati, Odisha, India",LOCALITY_PROXY
+Odisha,OD201,ARTO Khordha,,,,NOT_FOUND
+Odisha,OD21,RTO Jagatsinghpur,20.2593872,86.1660878,"Jagatsinghpur, Jagatsinghapur, Odisha, 754103, India",LOCALITY_PROXY
+Odisha,OD22,RTO Bhadrak,20.9854052,86.5934226,"Bhadrak, Odisha, India",LOCALITY_PROXY
+Odisha,OD23,RTO Jharsuguda,21.8019368,83.9713964,"Jharsuguda, Odisha, India",LOCALITY_PROXY
+Odisha,OD24,RTO Nabarangpur,19.228896,82.5665715,"Odisha Red Cross Blood Bank, Nabarangpur, NH26, Nabarangapur, Nabarangapur P.S, Nabarangapur, Odisha, 764059, India",LOCALITY_PROXY
+Odisha,OD25,RTO Nayagada,20.1439652,85.1154384,"Nayagarh Town, Khandapada - Nayagarh Road, Nayagarh, Odisha, 752069, India",LOCALITY_PROXY
+Odisha,OD26,RTO Nuapada,20.5412657,82.5292352,"Nuapada, Odisha, India",LOCALITY_PROXY
+Odisha,OD27,RTO Boudh,20.6407463,83.9969704,"Boudh, Odisha, India",LOCALITY_PROXY
+Odisha,OD28,RTO Debagada,,,,NOT_FOUND
+Odisha,OD29,RTO Kendrapada,,,,NOT_FOUND
+Odisha,OD3,RTO Balangir,20.6095183,83.1673029,"Balangir, Odisha, India",LOCALITY_PROXY
+Odisha,OD30,RTO Malkangiri,18.2744685,81.9520316,"Malkangiri, Odisha, India",LOCALITY_PROXY
+Odisha,OD31,RTO Subarnapur,20.8535784,83.8529159,"Subarnapur, Odisha, India",LOCALITY_PROXY
+Odisha,OD32,RTO Bhanjanagar,20.0209157,84.4864172,"Bhanjanagar, Ganjam, Odisha, India",LOCALITY_PROXY
+Odisha,OD33,RTO Bhubaneswar-II,20.3605438,85.8286403,"Regional Transport Office Bhubaneswar II, Nandankanan Road, Ward 3, North Zone, Bhubaneswar Municipal Corporation, Bhubaneswar (M.Corp.), Khordha, Odisha, 751024, India",LOCALITY_PROXY
+Odisha,OD34,RTO Jajpur,20.8746788,86.1215393,"Jajpur, Odisha, India",LOCALITY_PROXY
+Odisha,OD35,RTO Talacher,,,,NOT_FOUND
+Odisha,OD4,RTO Chandikhole,20.8199047,86.0488751,"FROM TARINI CHHAKA TO K.C. PUR ,CHANDIKHOLE AREA, KC Pur, Jenapur, Jajpur, Odisha, India",LOCALITY_PROXY
+Odisha,OD5,RTO Kataka,20.4686,85.8792,"Cuttack, Cuttack (M.Corp.) P.S, Cuttack, Odisha, 753001, India",LOCALITY_PROXY
+Odisha,OD6,RTO Dhenkanal,20.8351494,85.6022305,"Dhenkanal, Odisha, India",LOCALITY_PROXY
+Odisha,OD7,RTO Ganjam,19.6090068,84.7080633,"Ganjam, Odisha, India",LOCALITY_PROXY
+Odisha,OD8,RTO Kalahandi,19.8265757,83.0408702,"Kalahandi, Odisha, India",LOCALITY_PROXY
+Odisha,OD9,RTO Kendujhar,21.5892323,85.6687841,"Kendujhar, Odisha, India",LOCALITY_PROXY
+Odisha,OD901,ARTO Badabil,,,,NOT_FOUND
+Puducherry,PY1,Puducherry,11.9340568,79.8306447,"Puducherry, Puducherry Taluk, Puducherry, 605001, India",LOCALITY_PROXY
+Puducherry,PY11,Bahour,11.8057097,79.7427349,"Bahour, Bahour Taluk, Puducherry, 607402, India",LOCALITY_PROXY
+Puducherry,PY2,Karaikal,10.91571,79.8375761,"Karaikal, Karaikal Taluk, Karaikal, Puducherry, 609602, India",LOCALITY_PROXY
+Puducherry,PY3,Mahe,11.7021978,75.5364701,"Mahé, Mahe Taluk, Puducherry, 673310, India",LOCALITY_PROXY
+Puducherry,PY4,Yanam,16.7385032,82.2106199,"Yanam, Yanam Taluk, Puducherry, 533464, India",LOCALITY_PROXY
+Puducherry,PY5,Oulgaret,11.9414045,79.8064577,"Ozhukarai, Ozhukarai Taluk, Puducherry, 605005, India",LOCALITY_PROXY
+Puducherry,PY51,Thirubuvanai(Villianur),11.918113,79.6603188,"State Bank of India, Villupuram - Puducherry Saalai, Madhagadipet, Thirubuvanai, Villianur Taluk, Puducherry, 605102, India",LOCALITY_PROXY
+Punjab,PB1,Punjab STA(RAC)/(AITP),,,,NOT_FOUND
+Punjab,PB10,RTO Ludhiana,30.9090157,75.851601,"Ludhiana, Ludhiana (West) Tahsil, Ludhiana, Punjab, 141001, India",LOCALITY_PROXY
+Punjab,PB11,RTO Patiala,30.2092778,76.3397231,"Patiala, Punjab, India",LOCALITY_PROXY
+Punjab,PB12,RTO Ropar,30.9688367,76.526088,"Rupnagar, Rupnagar Tahsil, Rupnagar, Punjab, 140001, India",LOCALITY_PROXY
+Punjab,PB13,RTO Sangrur,30.135717,75.8533326,"Sangrur, Punjab, India",LOCALITY_PROXY
+Punjab,PB14,SDM Ajnala,,,,NOT_FOUND
+Punjab,PB15,SDM Abohar,,,,NOT_FOUND
+Punjab,PB16,SDM Anandpur Sahib,,,,NOT_FOUND
+Punjab,PB17,SDM Baba Bakala,,,,NOT_FOUND
+Punjab,PB18,SDM Batala,,,,NOT_FOUND
+Punjab,PB19,RTO Barnala,30.3716802,75.5039887,"Barnala, Punjab, India",LOCALITY_PROXY
+Punjab,PB2,RTO Amritsar,31.6356659,74.8787496,"Amritsar, Amritsar I Tahsil, Amritsar, Punjab, 143001, India",LOCALITY_PROXY
+Punjab,PB20,SDM Balachaur,,,,NOT_FOUND
+Punjab,PB21,SDM Dasuya,,,,NOT_FOUND
+Punjab,PB22,RTO Fazilka,30.3198406,74.1217943,"Fazilka, Punjab, India",LOCALITY_PROXY
+Punjab,PB23,RTO Fatehgarh Sahib,30.6634042,76.3803,"Fatehgarh Sahib, Punjab, India",LOCALITY_PROXY
+Punjab,PB24,SDM Garshankar,,,,NOT_FOUND
+Punjab,PB25,SDM Jagraon,,,,NOT_FOUND
+Punjab,PB26,SDM Khanna,,,,NOT_FOUND
+Punjab,PB27,SDM Kharar,,,,NOT_FOUND
+Punjab,PB28,RTO Malerkotla,30.533129,75.8807604,"Malerkotla, Malerkotla Tahsil, Malerkotla, Punjab, 148023, India",LOCALITY_PROXY
+Punjab,PB29,RTO Moga,30.7877554,75.159359,"Moga, Punjab, India",LOCALITY_PROXY
+Punjab,PB3,RTO Bathinda,30.1794814,75.0471098,"Bathinda, Punjab, India",LOCALITY_PROXY
+Punjab,PB30,RTO Muktsar Sahib,30.2867162,74.5262234,"Sri Muktsar Sahib, Punjab, India",LOCALITY_PROXY
+Punjab,PB31,RTO Mansa,29.8764133,75.4889564,"Mansa, Punjab, India",LOCALITY_PROXY
+Punjab,PB32,RTO SBS Nagar,30.8260412,75.1989654,"SBS NAGAR PARK, Moga, Moga Tahsil, Moga, Punjab, 142001, India",LOCALITY_PROXY
+Punjab,PB33,SDM Nakodar,,,,NOT_FOUND
+Punjab,PB34,SDM Nabha,,,,NOT_FOUND
+Punjab,PB35,RTO Pathankot,32.3021899,75.6589406,"Pathankot, Punjab, India",LOCALITY_PROXY
+Punjab,PB36,SDM Phagwara,,,,NOT_FOUND
+Punjab,PB37,SDM Phillour,,,,NOT_FOUND
+Punjab,PB38,SDM Patti,,,,NOT_FOUND
+Punjab,PB39,SDM Rajpura,,,,NOT_FOUND
+Punjab,PB4,RTO Faridkot,30.6014507,74.7950176,"Faridkot, Punjab, India",LOCALITY_PROXY
+Punjab,PB40,SDM Rampura Phul,,,,NOT_FOUND
+Punjab,PB41,SDM Sultanpur Lodhi,,,,NOT_FOUND
+Punjab,PB42,SDM Samana,,,,NOT_FOUND
+Punjab,PB43,SDM Samrala,30.83745,76.1860092,"SDM office samrala, Ludhiana-Chandigarh Highway, Samrala, Samrala Tahsil, Ludhiana, Punjab, 141114, India",LOCALITY_PROXY
+Punjab,PB44,SDM Sunam,,,,NOT_FOUND
+Punjab,PB45,SDM Talwandi Sabo,,,,NOT_FOUND
+Punjab,PB46,RTO Tarn Taran,31.3212453,74.8416687,"Tarn Taran, Punjab, India",LOCALITY_PROXY
+Punjab,PB47,SDM Zira,,,,NOT_FOUND
+Punjab,PB48,SDM Amloh,,,,NOT_FOUND
+Punjab,PB49,SDM Khamano,,,,NOT_FOUND
+Punjab,PB5,RTO Ferozpur,30.4002579,74.0327747,"Fazilka-Ferozpur, Fazilka, Fazilka Tahsil, Fazilka, Punjab, 152123, India",LOCALITY_PROXY
+Punjab,PB50,SDM Budhlada,,,,NOT_FOUND
+Punjab,PB51,SDM Sardulgarh,,,,NOT_FOUND
+Punjab,PB52,SDM Bassi Pathana,,,,NOT_FOUND
+Punjab,PB53,SDM Malout,,,,NOT_FOUND
+Punjab,PB54,SDM Mukerian,,,,NOT_FOUND
+Punjab,PB55,SDM Payal,,,,NOT_FOUND
+Punjab,PB56,SDM Raikot,,,,NOT_FOUND
+Punjab,PB57,SDM Bholath,,,,NOT_FOUND
+Punjab,PB58,SDM Dera Baba Nanak,,,,NOT_FOUND
+Punjab,PB59,SDM Dhuri,,,,NOT_FOUND
+Punjab,PB6,RTO Gurdaspur,31.9037264,75.2275587,"Gurdaspur, Punjab, India",LOCALITY_PROXY
+Punjab,PB60,SDM Giddarbaha,,,,NOT_FOUND
+Punjab,PB61,SDM Jalalabad,,,,NOT_FOUND
+Punjab,PB62,SDM Jaito,,,,NOT_FOUND
+Punjab,PB63,SDM Khadur Sahib,,,,NOT_FOUND
+Punjab,PB64,SDM Moonak,,,,NOT_FOUND
+Punjab,PB65,RTO Sahibzada Ajit Singh Nagar,30.6908804,76.7114879,"Mohali, S.A.S. Nagar (Mohali) Tahsil, Sahibzada Ajit Singh Nagar, Punjab, 140062, India",LOCALITY_PROXY
+Punjab,PB66,SDM Nihal Singh Wala,,,,NOT_FOUND
+Punjab,PB67,SDM Shahkot,,,,NOT_FOUND
+Punjab,PB68,SDM Dhar Kalan,,,,NOT_FOUND
+Punjab,PB69,SDM Bagha Purana,,,,NOT_FOUND
+Punjab,PB7,RTO Hoshiarpur,31.6092942,75.8459754,"Hoshiarpur, Punjab, India",LOCALITY_PROXY
+Punjab,PB70,SDM Dera Bassi,,,,NOT_FOUND
+Punjab,PB71,SDM Chamkaur Sahib,,,,NOT_FOUND
+Punjab,PB72,SDM Patran,,,,NOT_FOUND
+Punjab,PB73,SDM Tapa,,,,NOT_FOUND
+Punjab,PB74,SDM Nangal,27.1742493,76.7387198,"SDM office reni, Reni-Rajgarh road, Makroda, Reni, Reni Tehsil, Alwar, Rajasthan, 301409, India",LOCALITY_PROXY
+Punjab,PB75,SDM Lehragaga,,,,NOT_FOUND
+Punjab,PB76,SDM Dharamkot,,,,NOT_FOUND
+Punjab,PB77,SDM Guru Har Sahai,,,,NOT_FOUND
+Punjab,PB78,SDM Banga,,,,NOT_FOUND
+Punjab,PB79,SDM Kotkapura,,,,NOT_FOUND
+Punjab,PB8,RTO Jalandhar,31.2922312,75.5678878,"Jalandhar, Punjab, India",LOCALITY_PROXY
+Punjab,PB80,SDM Maur Mandi,,,,NOT_FOUND
+Punjab,PB81,SDM Majitha,,,,NOT_FOUND
+Punjab,PB82,SDM Ahmedgarh,,,,NOT_FOUND
+Punjab,PB83,SDM Dudhan Sadhan,,,,NOT_FOUND
+Punjab,PB84,SDM Bhawnigarh,,,,NOT_FOUND
+Punjab,PB85,SDM Kalanaur,,,,NOT_FOUND
+Punjab,PB86,SDM Dirba,,,,NOT_FOUND
+Punjab,PB87,SDM Morinda,,,,NOT_FOUND
+Punjab,PB88,SDM Bhikhiwind,,,,NOT_FOUND
+Punjab,PB89,SDM Amritsar-2,,,,NOT_FOUND
+Punjab,PB9,RTO Kapurthala,31.3856476,75.3053304,"Kapurthala, Punjab, India",LOCALITY_PROXY
+Punjab,PB90,SDM Jalandhar-11,,,,NOT_FOUND
+Punjab,PB91,SDM Ludhiana East,,,,NOT_FOUND
+Punjab,PB92,SDM Amargarh,,,,NOT_FOUND
+Punjab,PB93,SDM Lopoke,,,,NOT_FOUND
+Punjab,PB99,SDM Dinanagar,,,,NOT_FOUND
+Rajasthan,RJ1,Ajmer RTO,26.4691,74.639,"Ajmer, Ajmer Tehsil, Ajmer, Rajasthan, India",LOCALITY_PROXY
+Rajasthan,RJ10,Churu DTO,28.2047781,74.6912996,"Churu, Rajasthan, India",LOCALITY_PROXY
+Rajasthan,RJ11,Dholpur DTO,26.7010642,77.896749,"Dhaulpur, Dhaulpur Tehsil, Dhaulpur, Rajasthan, 328001, India",LOCALITY_PROXY
+Rajasthan,RJ12,Dungarpur DTO,23.8538893,73.7087177,"Dungarpur, Dungarpur Tehsil, Dungarpur, Rajasthan, 314001, India",LOCALITY_PROXY
+Rajasthan,RJ13,Sri Ganganagar DTO,29.4605539,73.5850528,"Sri Ganganagar, Rajasthan, India",LOCALITY_PROXY
+Rajasthan,RJ14,Jaipur (First) RTO,26.914966,75.809544,"ASG Eye Hospital, plot no c, JTN Anukampa Plaza, Ground Floor & First Floor, 20-A, Bhagwan Das Rd, Jaipur, Rajasthan 302001, Bhagwandas Road, Adarsh Nagar, Jaipur, Jaipur Municipal Corporation, Jaipur Tehsil, Jaipur, Rajasthan, 302007, India",LOCALITY_PROXY
+Rajasthan,RJ141,"Jagatpura, Jaipur ARTO",,,,NOT_FOUND
+Rajasthan,RJ15,Jaisalmer DTO,27.0264162,70.777512,"Jaisalmer, Rajasthan, India",LOCALITY_PROXY
+Rajasthan,RJ16,Jalore DTO,25.2093482,72.3178889,"Jalore, Rajasthan, India",LOCALITY_PROXY
+Rajasthan,RJ17,Jhalawar DTO,24.3132368,76.5221078,"Jhalawar, Rajasthan, India",LOCALITY_PROXY
+Rajasthan,RJ18,Jhunjhunu DTO,28.0798944,75.5424211,"Jhunjhunu, Rajasthan, India",LOCALITY_PROXY
+Rajasthan,RJ19,Jodhpur RTO,26.2967719,73.0351433,"Jodhpur, Jodhpur Tehsil, Jodhpur, Rajasthan, India",LOCALITY_PROXY
+Rajasthan,RJ2,Alwar RTO,27.4140049,76.6170387,"Alwar, Rajasthan, India",LOCALITY_PROXY
+Rajasthan,RJ20,Kota RTO,25.1737019,75.8574194,"Kota, Ladpura Tehsil, Kota, Rajasthan, 324001, India",LOCALITY_PROXY
+Rajasthan,RJ21,Nagaur DTO,26.9873443,73.7389011,"Nagaur, Rajasthan, India",LOCALITY_PROXY
+Rajasthan,RJ22,Pali RTO,25.4552211,73.419389,"Pali, Rajasthan, India",LOCALITY_PROXY
+Rajasthan,RJ23,Sikar RTO,27.6624156,75.0279971,"Sikar, Rajasthan, India",LOCALITY_PROXY
+Rajasthan,RJ24,Sirohi DTO,24.8114047,72.8300257,"Sirohi, Rajasthan, India",LOCALITY_PROXY
+Rajasthan,RJ25,Sawai Madhopur DTO,26.2290186,76.3043561,"Sawai Madhopur, Rajasthan, India",LOCALITY_PROXY
+Rajasthan,RJ26,Tonk DTO,26.1223198,75.6632235,"Tonk, Rajasthan, India",LOCALITY_PROXY
+Rajasthan,RJ27,Udaipur RTO,24.578721,73.6862571,"Udaipur, Girwa Tehsil, Udaipur, Rajasthan, 313001, India",LOCALITY_PROXY
+Rajasthan,RJ28,Baran DTO,24.9208165,76.6821985,"Baran, Rajasthan, India",LOCALITY_PROXY
+Rajasthan,RJ29,Dausa RTO,26.8048659,76.4437457,"Dausa, Rajasthan, India",LOCALITY_PROXY
+Rajasthan,RJ3,Banswara DTO,23.4915047,74.3502172,"Banswara, Rajasthan, India",LOCALITY_PROXY
+Rajasthan,RJ30,Rajsamand DTO,25.2892459,73.8241077,"Rajsamand, Rajasthan, India",LOCALITY_PROXY
+Rajasthan,RJ31,Hanumangarh DTO,29.3659533,74.298429,"Hanumangarh, Rajasthan, India",LOCALITY_PROXY
+Rajasthan,RJ32,Kotputali DTO,,,,NOT_FOUND
+Rajasthan,RJ33,Ramganjmandi DTO,,,,NOT_FOUND
+Rajasthan,RJ34,Karoli DTO,27.673723,76.661911,"Karoli, Alwar Tehsil, Alwar, Rajasthan, India",LOCALITY_PROXY
+Rajasthan,RJ35,Pratapgarh DTO,24.0232221,74.6250275,"Pratapgarh, Rajasthan, India",LOCALITY_PROXY
+Rajasthan,RJ36,Beawar DTO,26.1070559,74.3128424,"Beawar, Railway Station Road, Beawar, Beawar Tehsil, Beawar, Rajasthan, 305900, India",LOCALITY_PROXY
+Rajasthan,RJ37,Didwana DTO,27.4061158,74.5577959,"Didwana, SH7D;60;84, Didwana, Didwana Tehsil, Didwana-Kuchaman, Rajasthan, 341300, India",LOCALITY_PROXY
+Rajasthan,RJ38,Abu Road DTO,24.4812736,72.7852867,"Abu Road, SH11, Gandhi Nagar, Abu Road, Abu Road Tehsil, Sirohi, Rajasthan, 307026, India",LOCALITY_PROXY
+Rajasthan,RJ39,Balotra DTO,25.8300564,72.2470946,"Balotra, SH68, Balotra, Pachpadra Tehsil, Balotra, Rajasthan, 344022, India",LOCALITY_PROXY
+Rajasthan,RJ4,Barmer DTO,25.5814853,71.1924922,"Barmer, Rajasthan, India",LOCALITY_PROXY
+Rajasthan,RJ40,Bhiwari DTO,20.6519507,77.5931203,"Bhiwari, Karanja, Washim, Maharashtra, 444110, India",LOCALITY_PROXY
+Rajasthan,RJ41,Chomu DTO,27.1726642,75.720359,"Chomu, Chomu Tehsil, Jaipur, Rajasthan, 303702, India",LOCALITY_PROXY
+Rajasthan,RJ42,Kishangarh DTO,26.5885585,74.861097,"Kishangarh, Kishangarh Tehsil, Ajmer, Rajasthan, 305802, India",LOCALITY_PROXY
+Rajasthan,RJ43,Phalodi DTO,27.0799335,72.5804849,"Phalodi, Rajasthan, India",LOCALITY_PROXY
+Rajasthan,RJ44,Sujangarh DTO,27.709355,74.4642899,"Sujangarh, SH20A, Sujangarh, Sujangarh Tehsil, Churu, Rajasthan, 331507, India",LOCALITY_PROXY
+Rajasthan,RJ46,Bhinmal DTO,25.0071053,72.2653077,"Bhinmal, Bhinmal Tehsil, Jalore, Rajasthan, 343029, India",LOCALITY_PROXY
+Rajasthan,RJ47,Dudu DTO,26.6811224,75.2320764,"Dudu, Dudu Tehsil, Jaipur, Rajasthan, 303008, India",LOCALITY_PROXY
+Rajasthan,RJ48,Kekri DTO,25.974212,75.1545672,"Kekri, Kekri Tehsil, Ajmer, Rajasthan, 305404, India",LOCALITY_PROXY
+Rajasthan,RJ49,Nohar DTO,29.1922355,74.7743423,"Nohar, SH106, 14 Barani, Nohar Tehsil, Hanumangarh, Rajasthan, 335523, India",LOCALITY_PROXY
+Rajasthan,RJ5,Bharatpur RTO,27.0246959,77.2920116,"Bharatpur, Rajasthan, India",LOCALITY_PROXY
+Rajasthan,RJ50,Nokha DTO,27.5552713,73.4755961,"Nokha, MDR37, Nokha, Nokha Tehsil, Bikaner, Rajasthan, 334803, India",LOCALITY_PROXY
+Rajasthan,RJ51,Sahapura (Bhilwara) DTO,,,,NOT_FOUND
+Rajasthan,RJ52,Sahapura (Jaipur) DTO,,,,NOT_FOUND
+Rajasthan,RJ53,Khetri DTO,28.0003366,75.784133,"Khetri, Khetri Tehsil, Jhunjhunu, Rajasthan, 333503, India",LOCALITY_PROXY
+Rajasthan,RJ54,Pipar City DTO,26.3746911,73.5315802,"Pipar City, MDR121, Pipar City, Pipar City Tehsil, Jodhpur, Rajasthan, 342600, India",LOCALITY_PROXY
+Rajasthan,RJ55,Pokhran DTO,26.9198813,71.9197573,"Pokaran, Pokaran Tehsil, Jaisalmer, Rajasthan, India",LOCALITY_PROXY
+Rajasthan,RJ56,Sadulshahar DTO,29.9030191,74.1721767,"Sadulshahar, SH7B, Sadulshahar, Sadulshahar Tehsil, Sri Ganganagar, Rajasthan, 335062, India",LOCALITY_PROXY
+Rajasthan,RJ57,Sumerpur DTO,25.1538056,73.0816488,"Sumerpur, Sumerpur Tehsil, Pali, Rajasthan, 306902, India",LOCALITY_PROXY
+Rajasthan,RJ58,Salumbar DTO,24.1879418,73.9405883,"Salumbar, Rajasthan, India",LOCALITY_PROXY
+Rajasthan,RJ59,Jaipur (Second) RTO,,,,NOT_FOUND
+Rajasthan,RJ6,Bhilwara DTO,25.470994,74.6961316,"Bhilwara, Rajasthan, India",LOCALITY_PROXY
+Rajasthan,RJ7,Bikaner RTO,28.0159286,73.3171367,"Bikaner, Bikaner Tehsil, Bikaner, Rajasthan, 334001, India",LOCALITY_PROXY
+Rajasthan,RJ8,Bundi DTO,25.4367659,75.7361471,"Bundi, Rajasthan, India",LOCALITY_PROXY
+Rajasthan,RJ9,Chittorgarh RTO,24.7171578,74.4718129,"Chittorgarh, Rajasthan, India",LOCALITY_PROXY
+Sikkim,SK1,RTO Gangtok,27.329046,88.6122673,"Gangtok, Gangtok subdivision, Gangtok, Sikkim, 737101, India",LOCALITY_PROXY
+Sikkim,SK2,Gyalsing,27.4185174,88.1808338,"Gyalshing, Sikkim, India",LOCALITY_PROXY
+Sikkim,SK3,Mangan,27.7497442,88.5212055,"Mangan, Sikkim, India",LOCALITY_PROXY
+Sikkim,SK5,Namchi,27.3031019,88.3785961,"Namchi, Sikkim, India",LOCALITY_PROXY
+Sikkim,SK6,Soreng,27.1901652,88.2006735,"Soreng, Sikkim, India",LOCALITY_PROXY
+Sikkim,SK7,Pakyong,27.228935,88.6471196,"Pakyong, Sikkim, India",LOCALITY_PROXY
+Tamil Nadu,TN1,Chennai (Central) RTO,13.0824232,80.2759622,"Puratchi Thalaivar Dr. M. G. Ramachandran Central, pathway, Evening Bazaar, Ward 59, Zone 5 Royapuram, Chennai, Chennai Metropolitan Area, Chennai District, Tamil Nadu, 600001, India",LOCALITY_PROXY
+Tamil Nadu,TN10,Chennai (South-West) RTO,11.0096192,76.9482085,"The Chennai Mobiles, Thiruvenkatasamy (TV Samy) Road, Ward 23, West Zone, Perur, Coimbatore South, Coimbatore, Tamil Nadu, 641002, India",LOCALITY_PROXY
+Tamil Nadu,TN18,Redhills RTO,13.1559967,80.205052,"Perambur Redhills High Road, Ward 23, Zone 3 Madhavaram, Chennai, Chennai Metropolitan Area, Madhavaram, Chennai District, Tamil Nadu, 600066, India",LOCALITY_PROXY
+Tamil Nadu,TN19,Chengalpattu RTO,12.6840886,79.9836371,"Chengalpattu, Chennai Metropolitan Area, Chengalpattu, Tamil Nadu, 603001, India",LOCALITY_PROXY
+Tamil Nadu,TN2,RTO Chennai (North West),13.0222347,77.5671832,"Indian Institute of Science, CV Raman Road, Malleswaram, Malleshwaram, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560012, India",LOCALITY_PROXY
+Tamil Nadu,TN20,Tiruvallur RTO,13.1394221,79.9070839,"Tiruvallur, Chennai Metropolitan Area, Thiruvallur, Tamil Nadu, 602001, India",LOCALITY_PROXY
+Tamil Nadu,TN21,Kancheepuram RTO,12.8796052,79.7042762,"Kancheepuram, Kanchipuram, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN22,Meenambakkam RTO,12.9866009,80.1726357,"Meenambakkam, Zone 12 Alandur, Chennai, Chennai Metropolitan Area, Alandur, Chennai District, Tamil Nadu, 600027, India",LOCALITY_PROXY
+Tamil Nadu,TN23,Vellore RTO,12.9021849,79.061104,"Vellore, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN24,Krishnagiri RTO,12.5152075,78.0093769,"Krishnagiri, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN25,Tiruvannamalai RTO,12.4289282,78.99915,"Tiruvannamalai, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN28,Namakkal (North) RTO,,,,NOT_FOUND
+Tamil Nadu,TN29,Dharmapuri RTO,12.1456131,78.1132217,"Dharmapuri, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN3,Chennai (North-East) RTO,11.0265794,77.0202902,"The Chennai Mobiles, G. D. Naidu Flyover, Argus Nagar, Ward 37, East Zone, Coimbatore, Coimbatore North, Coimbatore, Tamil Nadu, 641001, India",LOCALITY_PROXY
+Tamil Nadu,TN30,Salem (West) RTO,11.6738184,78.1095488,"Salem West, Salem, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN31,Cuddalore RTO,11.5202071,79.3396356,"Cuddalore, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN32,Viluppuram RTO,12.1166967,79.5989236,"Viluppuram, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN33,Erode RTO,11.4905282,77.3505274,"Erode, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN34,Tiruchengode RTO,11.3786608,77.8949223,"Tiruchengodu, Tiruchengode, Namakkal, Tamil Nadu, 637211, India",LOCALITY_PROXY
+Tamil Nadu,TN36,Gopichettipalayam RTO,,,,NOT_FOUND
+Tamil Nadu,TN37,Coimbatore (South) RTO,10.9334646,76.8639039,"Coimbatore South, Coimbatore, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN38,Coimbatore (North) RTO,11.0183356,76.9557215,"Coimbatore North, Dr Rajendra Prasad Road, Tatabad, Ward 50, Central Zone, Coimbatore, Coimbatore North, Coimbatore, Tamil Nadu, 641001, India",LOCALITY_PROXY
+Tamil Nadu,TN39,Tiruppur (North) RTO,11.1066254,77.3427939,"Tiruppur North, Avinashi - Tirupur - Palladam - Pollachi, Khadarpet, Odakkadu, TiruppurNorth, Tiruppur, Tamil Nadu, 641601, India",LOCALITY_PROXY
+Tamil Nadu,TN4,Chennai (East) RTO,13.1058347,80.2097899,"State Bank of India, East Mada Street, Ward 94, Zone 8 Anna Nagar, Chennai, Chennai Metropolitan Area, Chennai District, Tamil Nadu, 600049, India",LOCALITY_PROXY
+Tamil Nadu,TN40,Mettupalayam RTO,11.3059363,76.9356545,"Mettuppalayam, Mettupalayam, Coimbatore, Tamil Nadu, 641301, India",LOCALITY_PROXY
+Tamil Nadu,TN41,Pollachi RTO,10.6588234,77.00873,"Pollachi, Coimbatore, Tamil Nadu, 642001, India",LOCALITY_PROXY
+Tamil Nadu,TN42,Tiruppur (South) RTO,11.025324,77.4244508,"Tiruppur South, Tiruppur, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN43,Ooty RTO,11.4126769,76.7030504,"Udhagamandalam, Nilgiris, Tamil Nadu, 643001, India",LOCALITY_PROXY
+Tamil Nadu,TN45,Tiruchi RTO,10.9981671,77.0162243,"Tiruchi Road, Sowripalayam, Singanallur, East Zone, Coimbatore South, Coimbatore, Tamil Nadu, 641015, India",LOCALITY_PROXY
+Tamil Nadu,TN46,Perambalur RTO,11.2902641,78.9300404,"Perambalur, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN47,Karur RTO,10.8217671,78.3828654,"Karur, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN48,Srirangam RTO,10.8573308,78.6930848,"Srirangam, Trichy Zone I, Trichy Corporation Limits, Srirangam, Tiruchirappalli, Tamil Nadu, 620006, India",LOCALITY_PROXY
+Tamil Nadu,TN49,Thanjavur RTO,10.659037,79.2014278,"Thanjavur, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN5,Chennai (North) RTO,13.0147569,80.2305388,"Aaksheaya Air India Apartments, North Mada Street, Srinagar Colony, Ward 171, Zone 13 Adyar, Chennai, Chennai Metropolitan Area, Guindy, Chennai District, Tamil Nadu, 600025, India",LOCALITY_PROXY
+Tamil Nadu,TN50,Tiruvarur RTO,10.8848,79.4551779,"Tiruvarur - Kodavasal - Kumbakonam Road, Semmangudi, Kumbakonam, Thanjavur, Tamil Nadu, 612602, India",LOCALITY_PROXY
+Tamil Nadu,TN508,Madurantagam UO,,,,NOT_FOUND
+Tamil Nadu,TN51,Nagapattinam RTO,10.6026203,79.7619348,"Nagapattinam, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN511,Poonamallee RTO,13.0417404,80.1006863,"Poonamallee, Chennai Metropolitan Area, Poonamallee, Thiruvallur, Tamil Nadu, 600056, India",LOCALITY_PROXY
+Tamil Nadu,TN512,Sholinganallur RTO,12.9179461,80.2268897,"Sholinganallur, Chennai District, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN513,Tambaram RTO,12.9257923,80.1179194,"Tambaram, Tambaram Railway Station West Entrance, West Tambaram, Tambaram, Chennai Metropolitan Area, Tambaram, Chengalpattu, Tamil Nadu, 600045, India",LOCALITY_PROXY
+Tamil Nadu,TN514,Gudiyatham UO,12.9485676,78.8705336,"Gudiyatham, Vellore, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN515,Vaniyambadi RTO,12.6787174,78.6199879,"Vaniyambadi, Tirupattur, Tamil Nadu, 635752, India",LOCALITY_PROXY
+Tamil Nadu,TN516,Arani RTO,13.3310399,80.0835726,"Arani, Chennai Metropolitan Area, Ponneri, Thiruvallur, Tamil Nadu, 601101, India",LOCALITY_PROXY
+Tamil Nadu,TN517,Paramathi Vellure UO,,,,NOT_FOUND
+Tamil Nadu,TN52,Sankagiri RTO,11.4760857,77.8704045,"Sankagiri, Sankari, Salem, Tamil Nadu, 637301, India",LOCALITY_PROXY
+Tamil Nadu,TN526,Rasipuram UO,11.4537338,78.1784576,"Rasipuram, Railway Station Rd, Rasipuram, Namakkal, Tamil Nadu, 637408, India",LOCALITY_PROXY
+Tamil Nadu,TN527,Harur UO,12.0545748,78.4786186,"Harur, Dharmapuri, Tamil Nadu, 636902, India",LOCALITY_PROXY
+Tamil Nadu,TN535,Omalure UO,,,,NOT_FOUND
+Tamil Nadu,TN54,Salem (East) RTO,11.6626985,78.1761654,"Salem East, Salem New Bypass Road, THILLAI NAGAR, 3rd Agraharam, Ponnammapet, Salem, Tamil Nadu, 636003, India",LOCALITY_PROXY
+Tamil Nadu,TN544,Chidambaram RTO,11.3920706,79.703025,"Chidambaram, Railway Feeder Road, Chidambaram, Cuddalore, Tamil Nadu, 608001, India",LOCALITY_PROXY
+Tamil Nadu,TN55,Pudukottai RTO,10.3826515,78.8191259,"Pudukkottai, Pudukkottai taluk, Pudukkottai, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN553,Virudhachalam UO,11.5478752,79.38454,"Virudhachalam, Cuddalore, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN56,Perundurai RTO,11.2539029,77.6288316,"Perundurai, Perundurai R.S. - Arachalur Road, Kuttapalayam, Perundurai, Erode, Tamil Nadu, 638112, India",LOCALITY_PROXY
+Tamil Nadu,TN562,Neyveli UO,11.535987,79.4824392,"Neyveli, Virudhachalam, Cuddalore, Tamil Nadu, 607803, India",LOCALITY_PROXY
+Tamil Nadu,TN57,Dindigul RTO,10.4257161,77.8154728,"Dindigul, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN571,Tindivanam RTO,12.2261678,79.6515049,"Tindivanam, Viluppuram, Tamil Nadu, 604001, India",LOCALITY_PROXY
+Tamil Nadu,TN577,Ulundurpet RTO,11.7020294,79.3181777,"Ulundurpet, Grand Southern Trunk Road, Ulundurpettai, Kallakurichi, Tamil Nadu, 606107, India",LOCALITY_PROXY
+Tamil Nadu,TN578,Bhavani UO,11.4699779,77.3312149,"Bhavani, Gobichettipalayam, Erode, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN579,Sathyamangalam UO,11.5523741,77.2653758,"Sathyamangalam, Erode, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN58,Madurai (South) RTO,9.8696551,78.0865124,"Madurai South, Madurai, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN580,Avinashi UO,11.1900066,77.2679915,"Avinashi, Avanashi, Tiruppur, Tamil Nadu, 641654, India",LOCALITY_PROXY
+Tamil Nadu,TN581,Udumalpet RTO,10.5839,77.25,"Udumalapettai, Udumalaipettai, Tiruppur, Tamil Nadu, 642126, India",LOCALITY_PROXY
+Tamil Nadu,TN582,Gudalore UO,13.0895168,79.5153641,"Gudalore, Arakkonam, Ranipet, Tamil Nadu, 632510, India",LOCALITY_PROXY
+Tamil Nadu,TN583,Tiruveranbur UO,,,,NOT_FOUND
+Tamil Nadu,TN584,Manaparai UO,10.6073393,78.4181106,"Manaparai, ODR, Ponmuchanti, Manapparai, Tiruchirappalli, Tamil Nadu, 621306, India",LOCALITY_PROXY
+Tamil Nadu,TN585,Kulithali UO,,,,NOT_FOUND
+Tamil Nadu,TN586,Thuraiyur UO,11.2302028,78.5650695,"Thuraiyur, Tiruchirappalli, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN587,Pattukottai Unit Office,,,,NOT_FOUND
+Tamil Nadu,TN588,Mannargudi UO,10.675141,79.4553714,"Mannargudi, Station Road, Vanjur, Mannargudi, Thiruvarur, Tamil Nadu, 614001, India",LOCALITY_PROXY
+Tamil Nadu,TN589,Mayiladuthurai RTO,11.1018614,79.6503162,"Mayiladuthurai, Tamil Nadu, 609001, India",LOCALITY_PROXY
+Tamil Nadu,TN59,Madurai (North) RTO,9.9640401,78.1588706,"Madurai North, Madurai, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN590,Mettur RTO,11.7928257,77.8648624,"Mettur, Salem, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN591,Attur RTO,10.2877695,77.8520822,"Attur, Athoor, Dindigul, Tamil Nadu, 624707, India",LOCALITY_PROXY
+Tamil Nadu,TN592,Aranthangi UO,10.1686451,78.9927909,"Aranthangi, Aranthangi taluk, Pudukkottai, Tamil Nadu, 614616, India",LOCALITY_PROXY
+Tamil Nadu,TN593,Kangeyam UO,10.9902543,77.6282496,"Kangeyam, Tiruppur, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN594,Dharapuram RTO,10.7369082,77.5260968,"Dharapuram, Tiruppur, Tamil Nadu, 638656, India",LOCALITY_PROXY
+Tamil Nadu,TN595,Oddanchatram UO,10.4851135,77.7460054,"Oddanchatram, Palani-Dindigul Road, Oddanchatram, Dindigul, Tamil Nadu, 624619, India",LOCALITY_PROXY
+Tamil Nadu,TN596,Batlagundu UO,10.1636087,77.7590978,"Batlagundu, Nilakkottai, Dindigul, Tamil Nadu, 624202, India",LOCALITY_PROXY
+Tamil Nadu,TN597,Palani RTO,10.4511094,77.5154495,"Palani, Dindigul, Tamil Nadu, 624601, India",LOCALITY_PROXY
+Tamil Nadu,TN598,Thirumangalam UO,13.0841203,80.199892,"Thirumangalam, Zone 8 Anna Nagar, Chennai, Chennai Metropolitan Area, Chennai District, Tamil Nadu, 600040, India",LOCALITY_PROXY
+Tamil Nadu,TN599,Vadipatti UO,10.0790057,78.0360014,"Vadipatti, Madurai, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN6,Chennai (South-East) RTO,12.9210402,77.6657755,"Outer Ring Road, Iblur, Shivanasamudra Ward, Bengaluru East City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560103, India",LOCALITY_PROXY
+Tamil Nadu,TN60,Theni RTO,9.8692558,77.4222974,"Theni, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN600,Melur UO,10.0858443,78.3560235,"Melur, Madurai, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN601,Uthamapalayam UO,9.7662548,77.3299043,"Uthamapalayam, Theni, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN602,Karaikudi UO,10.0728444,78.7795194,"Karaikudi, Karaikkudi, Sivagangai, Tamil Nadu, 630001, India",LOCALITY_PROXY
+Tamil Nadu,TN603,Paramakudi UO,9.4867151,78.6722718,"Paramakudi, Ramanathapuram, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN604,Sivakasi RTO,9.4627995,77.7891013,"Sivakasi, Railway Feeder Road, Thiruthangal, Sivakasi, Virudhunagar, Tamil Nadu, 626123, India",LOCALITY_PROXY
+Tamil Nadu,TN605,Srivilliputhur RTO,9.5601364,77.6091287,"Srivilliputhur, Virudhunagar, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN606,Thiruchendur RTO,8.4777233,78.1139482,"Thiruchendur Beach, Alanthalai, Tiruchendur, Thoothukudi, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN607,Kovilpatti RTO,9.17559,77.8687,"Kovilpatti, Thoothukudi, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN608,Valliyur UO,8.3768343,77.6142866,"Valliyur, பயணியர் விடுதிச் சாலை, Valiyoor, Radhapuram, Tirunelveli, Tamil Nadu, 627117, India",LOCALITY_PROXY
+Tamil Nadu,TN609,Arakkonam UO,13.0300843,79.6087775,"Arakkonam, Ranipet, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN61,Ariyalur RTO,11.1530559,79.2585797,"Ariyalur, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN610,Sankarankovil RTO,9.170073,77.535369,"Sankarankovil, Sankarankoil, Tenkasi, Tamil Nadu, 627756, India",LOCALITY_PROXY
+Tamil Nadu,TN611,Ambasamuthiram UO,9.91547,77.5440409,"Sitharpatty Vilakku - Ganeshapuram - Ambasamuthiram Road, Kandamanur, Andipatti, Theni, Tamil Nadu, 625517, India",LOCALITY_PROXY
+Tamil Nadu,TN612,Ambattur RTO,13.1055654,80.1639586,"Zone 7 Ambattur, Chennai, Chennai Metropolitan Area, Ambattur, Chennai District, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN613,Valappadi UO,11.6549035,78.4016346,"Valappadi Gate, Valapady - Thimmanaickenpatty Road, Vazhapadi, Salem, Tamil Nadu, 636115, India",LOCALITY_PROXY
+Tamil Nadu,TN614,Sriperumbudur RTO,12.9666144,79.9458077,"Sriperumbudur, Chennai Metropolitan Area, Sriperumbudur, Kanchipuram, Tamil Nadu, 602105, India",LOCALITY_PROXY
+Tamil Nadu,TN615,Kallakurichi RTO,11.7946847,79.0388211,"Kallakurichi, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN616,Palacode UO,12.3041231,78.0728817,"Palacode, Palakkodu, Dharmapuri, Tamil Nadu, 636808, India",LOCALITY_PROXY
+Tamil Nadu,TN617,Vedachandur UO,10.537248,77.9069188,"Vedachandur, Oddanchatram, Dindigul, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN620,Sulur UO,10.9890536,77.1014971,"Sulur, Coimbatore, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN621,Musuri UO,12.9606691,77.6377024,"Musuri Apartments, Domlur Service Road, Domlur Village, Domlur, Domluru, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560071, India",LOCALITY_PROXY
+Tamil Nadu,TN622,Aruppukottai UO,9.888551,78.1172145,"Aruppukottai Salai, Avaniyapuram, Madurai, Madurai South, Madurai, Tamil Nadu, 625012, India",LOCALITY_PROXY
+Tamil Nadu,TN623,Sirkali UO,11.2659039,79.7443269,"Sirkali, Mayiladuthurai, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN624,Thirupattur RTO,10.9214521,78.8296434,"Poovalur - Siruganur - Thirupattur Road, Pallapuram, Lalgudi, Tiruchirappalli, Tamil Nadu, 620601, India",LOCALITY_PROXY
+Tamil Nadu,TN625,Gummidipoondi UO,13.4308848,80.0821379,"Gummidipoondi, Thiruvallur, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN626,Panruti UO,11.7722823,79.5518978,"Panruti, Cuddalore, Tamil Nadu, 607106, India",LOCALITY_PROXY
+Tamil Nadu,TN627,Gingee UO,12.2544154,79.4157756,"Gingee, Viluppuram, Tamil Nadu, 604202, India",LOCALITY_PROXY
+Tamil Nadu,TN628,Ambur UO,12.7874171,78.7188211,"Ambur, Tirupattur, Tamil Nadu, 635802, India",LOCALITY_PROXY
+Tamil Nadu,TN629,Illuppur UO,10.5136995,78.6215544,"Iluppur, Illuppur taluk, Pudukkottai, Tamil Nadu, 622102, India",LOCALITY_PROXY
+Tamil Nadu,TN63,Sivagangai RTO,9.9650599,78.7204283,"Sivagangai, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN630,Thiruthuraipoondi UO,10.5317373,79.6400749,"Thiruthuraipoondi, Thiruvarur, Tamil Nadu, 614713, India",LOCALITY_PROXY
+Tamil Nadu,TN631,Lalgudi UO,10.8754197,78.8153244,"Lalgudi, 4th cross street, Krishnapuram, Lalgudi, Tiruchirappalli, Tamil Nadu, 621601, India",LOCALITY_PROXY
+Tamil Nadu,TN632,Aravakurichi UO,10.8505925,77.9260843,"Aravakurichi, Karur, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN633,Valparai UO,10.3279931,76.9557258,"Valparai, Coimbatore, Tamil Nadu, 642127, India",LOCALITY_PROXY
+Tamil Nadu,TN634,Thiruttani UO,12.6827988,79.9837094,"Madras Thiruttani Road, Alapakkam, Chengalpattu, Chennai Metropolitan Area, Chengalpattu, Tamil Nadu, 603001, India",LOCALITY_PROXY
+Tamil Nadu,TN635,Cheyyar UO,12.6563891,79.5404577,"Cheyyar, Tiruvannamalai, Tamil Nadu, 604407, India",LOCALITY_PROXY
+Tamil Nadu,TN636,Usilampatti UO,9.9706372,77.7939864,"Usilampatti, Vathalagundu - Peraiyur - Kariyapatti - Thiruchuli - Kamuthi - Sayalkudi Road, Usilampatti, Madurai, Tamil Nadu, 625532, India",LOCALITY_PROXY
+Tamil Nadu,TN637,Manmangalam UO,11.0261225,78.0652004,"Manmangalam, Karur, Tamil Nadu, 639006, India",LOCALITY_PROXY
+Tamil Nadu,TN638,Kumarapalayam RTO,11.3882525,77.7778376,"Kumarapalayam, Namakkal, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN639,Thirukalukuntram UO,,,,NOT_FOUND
+Tamil Nadu,TN64,Madurai (Central) RTO,9.9290104,78.1018357,"மதுரை மத்திய சிறைச்சாலை, Arasaradi Arapalayam Salai, Kalavasal, Madurai, Madurai South, Madurai, Tamil Nadu, 625016, India",LOCALITY_PROXY
+Tamil Nadu,TN640,Natham UO,10.2689998,78.2507119,"Natham, Dindigul, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN641,Alangudi UO,10.3603703,78.9778724,"Alangudi, Pudukkottai, Alangudi taluk, Pudukkottai, Tamil Nadu, 622301, India",LOCALITY_PROXY
+Tamil Nadu,TN643,Rajapalayam UO,9.4031584,77.5182644,"Rajapalayam, Virudhunagar, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN644,Alangulam UO,8.859726,77.4882218,"Alangulam, Tenkasi, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN65,Ramanathapuram RTO,9.5205576,78.5184635,"Ramanathapuram, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN66,Coimbatore (Central) RTO,11.0101816,76.9663798,"SPS Travels India, 214A, Sarojini Naidu Road, Ram Nagar, Ward 54, Central Zone, Coimbatore, Coimbatore North, Coimbatore, Tamil Nadu, 641001, India",LOCALITY_PROXY
+Tamil Nadu,TN67,Virudhunagar RTO,9.4926289,77.8631831,"Virudhunagar, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN68,Kumbakonam RTO,10.9604108,79.3820861,"Kumbakonam, Thanjavur, Tamil Nadu, 612001, India",LOCALITY_PROXY
+Tamil Nadu,TN69,Thoothukudi RTO,8.8457035,77.9938178,"Thoothukudi, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN7,Chennai (South) RTO,13.1191325,80.1513025,"State Bank of India, South Park Street, Venkatapuram, Ward 81, Zone 7 Ambattur, Chennai, Chennai Metropolitan Area, Ambattur, Chennai District, Tamil Nadu, 600053, India",LOCALITY_PROXY
+Tamil Nadu,TN70,Hosur RTO,12.7183361,77.8229481,"Hosur, Railway Station Road, Dinnur, Hosur, Krishnagiri, Tamil Nadu, 635109, India",LOCALITY_PROXY
+Tamil Nadu,TN72,Tirunelveli RTO,8.5495014,77.5805178,"Tirunelveli, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN73,Ranipet RTO,12.9186243,79.4081921,"Ranipet, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN74,Nagercoil RTO,8.1839904,77.4315437,"Nagercoil, Agastheeswaram, Kanniyakumari, Tamil Nadu, 629001, India",LOCALITY_PROXY
+Tamil Nadu,TN75,Marthandam RTO,8.3065018,77.2223116,"Marthandam, Vilavancode, Kanniyakumari, Tamil Nadu, 629165, India",LOCALITY_PROXY
+Tamil Nadu,TN76,Tenkasi RTO,9.0933908,77.4758373,"Tenkasi, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN81,Tiruchi(East) RTO,10.9973948,77.0005346,"Bank of India, Tiruchi Road, Ward 67, East Zone, Coimbatore, Coimbatore North, Coimbatore, Tamil Nadu, 641001, India",LOCALITY_PROXY
+Tamil Nadu,TN85,Kundrathur RTO,12.9957704,80.0973114,"Kundrathur, Chennai Metropolitan Area, Kundrathur, Kanchipuram, Tamil Nadu, 600069, India",LOCALITY_PROXY
+Tamil Nadu,TN86,Erode (West) RTO,11.1652875,77.6022645,"West Raja Street, Chennimalai, Perundurai, Erode, Tamil Nadu, 638051, India",LOCALITY_PROXY
+Tamil Nadu,TN88,Namakkal (South) RTO,,,,NOT_FOUND
+Tamil Nadu,TN9,Chennai (West) RTO,13.0510984,80.2118631,"State Bank of India, Jawaharlal Nehru Road (100 Feet Road), Ward 130, Zone 10 Kodambakkam, Chennai, Chennai Metropolitan Area, Mambalam, Chennai District, Tamil Nadu, 600026, India",LOCALITY_PROXY
+Tamil Nadu,TN90,Salem (South) RTO,11.5808214,78.073715,"Salem South, Salem, Tamil Nadu, India",LOCALITY_PROXY
+Tamil Nadu,TN99,Coimbatore (West) RTO,11.0254886,76.9064153,"Khadi India, Maruthamalai Road, Ward 16, West Zone, Coimbatore, Coimbatore South, Coimbatore, Tamil Nadu, 641001, India",LOCALITY_PROXY
+Telangana,TG1,RTA Adilabad,19.6759452,78.5339895,"Adilabad, Adilabad Urban Mandal, Adilabad, Telangana, 504001, India",LOCALITY_PROXY
+Telangana,TG10,RTA-Hyderabad-NZ,17.360589,78.4740613,"Hyderabad, Bahadurpura mandal, Hyderabad, Telangana, India",LOCALITY_PROXY
+Telangana,TG102,Unit Office Huzurabad,18.203513,79.399576,"Post Partum Unit (PPU), Huzurabad, TGSRTC Huzurabad Bus Station Inner Road, Huzurabad, Huzurabad mandal, Karimnagar, Telangana, 505468, India",LOCALITY_PROXY
+Telangana,TG107,RTA Ibrahimpatnam,17.1952924,78.6508564,"Ibrahimpatnam, Ibrahimpatnam mandal, Ranga Reddy, Telangana, 501506, India",LOCALITY_PROXY
+Telangana,TG108,RTA Uppal,17.4025091,78.5612562,"Uppal, Ward 7 Chilka Nagar, Greater Hyderabad Municipal Corporation East Zone, Hyderabad, Uppal mandal, Medchal–Malkajgiri, Telangana, 500039, India",LOCALITY_PROXY
+Telangana,TG11,RTA-Hyderabad-EZ,,,,NOT_FOUND
+Telangana,TG116,Unit Office Armoor,,,,NOT_FOUND
+Telangana,TG12,RTA-Hyderabad-SZ,,,,NOT_FOUND
+Telangana,TG121,Unit Office Korutla,,,,NOT_FOUND
+Telangana,TG122,Unit Office Ramagundam,18.7677924,79.4351169,"Ramgundam Railway Health Unit, Ramagundam Railway Flyover., Ramagundam, Ramagundam mandal, Peddapalli, Telangana, 505208, India",LOCALITY_PROXY
+Telangana,TG128,Unit Office Bhadrachalam,,,,NOT_FOUND
+Telangana,TG129,Unit Office Kodad,,,,NOT_FOUND
+Telangana,TG13,RTA-Hyderabad-WZ,,,,NOT_FOUND
+Telangana,TG131,Unit Office Kalwakurthy,,,,NOT_FOUND
+Telangana,TG132,Unit Office Pebbair,,,,NOT_FOUND
+Telangana,TG134,Unit Office Pargi,,,,NOT_FOUND
+Telangana,TG15,RTA Sangareddy,17.8684342,77.8227189,"Sangareddy, Telangana, India",LOCALITY_PROXY
+Telangana,TG16,RTA Nizamabad,18.6731912,78.0978195,"Nizamabad, Nizamabad South mandal, Nizamabad, Telangana, 503001, India",LOCALITY_PROXY
+Telangana,TG17,RTA Kamareddy,18.316551,78.0539381,"Kamareddy, Telangana, India",LOCALITY_PROXY
+Telangana,TG18,RTA Nirmal,19.091521,78.396609,"Nirmal, Telangana, India",LOCALITY_PROXY
+Telangana,TG19,RTA Mancherial,18.9812967,79.5198096,"Mancherial, Telangana, India",LOCALITY_PROXY
+Telangana,TG2,RTA Karimnagar,18.4348122,79.1328042,"Karimnagar, Karimnagar mandal, Karimnagar, Telangana, 505001, India",LOCALITY_PROXY
+Telangana,TG20,RTA Komrambheem,,,,NOT_FOUND
+Telangana,TG207,Unit Office Shadnagar,17.0765076,78.2068956,"Post Partum Unit (PPU), Shadnagar, Old NH 7 Hyderabad Road, Farooqnagar, Farooqnagar mandal, Ranga Reddy, Telangana, 509216, India",LOCALITY_PROXY
+Telangana,TG208,Unit Office Kukatpally,17.490815,78.396851,"MedWise Hospital (A unit of Chirayu Avigna Healthcare), Remedy Hospital Lane, Phase 3, KPHB Colony, Ward 115 Balaji Nagar, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Kukatpally mandal, Medchal–Malkajgiri, Telangana, 500085, India",LOCALITY_PROXY
+Telangana,TG21,RTA Jagityal,18.8249636,78.8788332,"Jagityal_Rural mandal, Jagtial, Telangana, India",LOCALITY_PROXY
+Telangana,TG215,Unit Office Zahirabad,17.6801173,77.6131578,"Post Partum Unit (PPU), Zaheerabad, Pune - Machilipatnam Highway, Allipur, Zahirabad mandal, Medak, Telangana, 502220, India",LOCALITY_PROXY
+Telangana,TG216,Unit Office Bhodan,,,,NOT_FOUND
+Telangana,TG22,RTA Peddapalli,18.6206531,79.4950171,"Peddapalli, Telangana, India",LOCALITY_PROXY
+Telangana,TG23,RTA Rajanna,18.452116,78.7645584,"Rajanna Sircilla, Telangana, India",LOCALITY_PROXY
+Telangana,TG24,RTA Warangal,17.9820644,79.5970954,"Warangal, Warangal mandal, Warangal, Telangana, 506002, India",LOCALITY_PROXY
+Telangana,TG25,RTA Jayashankar,18.5159872,79.9693966,"Jayashankar Bhupalapally, Telangana, India",LOCALITY_PROXY
+Telangana,TG26,RTA Mahabubabad,17.7138983,80.0413425,"Mahabubabad, Telangana, India",LOCALITY_PROXY
+Telangana,TG27,RTA Jangoan,17.7557919,79.1323896,"Jangoan mandal, Jangaon, Telangana, 506167, India",LOCALITY_PROXY
+Telangana,TG28,RTA Bhadradri,17.7166633,80.5712609,"Bhadradri Kothagudem, Telangana, India",LOCALITY_PROXY
+Telangana,TG29,RTA Suryapet,17.0800139,79.792533,"Suryapet, Telangana, India",LOCALITY_PROXY
+Telangana,TG3,RTA Hanumakonda,18.032699,79.4283969,"Hanumakonda, Telangana, India",LOCALITY_PROXY
+Telangana,TG30,RTA Yadadri,17.5840567,78.9467282,"Yadagirigutta, Yadagirigutta mandal, Yadadri Bhuvanagiri, Telangana, 508115, India",LOCALITY_PROXY
+Telangana,TG304,Unit Office Sattupalli,,,,NOT_FOUND
+Telangana,TG305,Unit Office Miryalaguda,,,,NOT_FOUND
+Telangana,TG31,RTA Nagarkurnool,16.4157626,78.6830433,"Nagarkurnool, Telangana, India",LOCALITY_PROXY
+Telangana,TG32,RTA Wanaparthy,16.2852944,77.9864473,"Wanaparthy, Telangana, India",LOCALITY_PROXY
+Telangana,TG33,RTA Jogulamba,16.0999202,77.7341584,"Jogulamba Gadwal, Telangana, India",LOCALITY_PROXY
+Telangana,TG34,RTA Vikarabad,17.2702855,77.745297,"Vikarabad, Telangana, India",LOCALITY_PROXY
+Telangana,TG35,RTA Medak,17.9375095,78.211745,"Medak, Telangana, India",LOCALITY_PROXY
+Telangana,TG36,RTA Siddipet,18.0055851,78.896113,"Siddipet, Telangana, India",LOCALITY_PROXY
+Telangana,TG37,Mulugu,18.3145348,80.3458816,"Mulugu, Telangana, India",LOCALITY_PROXY
+Telangana,TG38,Narayanpet,16.7005518,77.6164845,"Narayanpet, Telangana, India",LOCALITY_PROXY
+Telangana,TG4,RTA Khammam,17.2465351,80.1500326,"Khammam, Khammam Urban mandal, Khammam, Telangana, 507003, India",LOCALITY_PROXY
+Telangana,TG404,Unit Office Wyra,17.2484851,80.1488136,"AKHILA EYE HOSPITAL(A UNIT OF M & M HEALTHCARE SERVICES ), Wyra Road, Nizampet, Khammam, Khammam Urban mandal, Khammam, Telangana, 507002, India",LOCALITY_PROXY
+Telangana,TG415,Unit Office Patancheruvu,,,,NOT_FOUND
+Telangana,TG5,RTA Nalgonda,17.0504406,79.2669235,"Nalgonda, Nalgonda mandal, Nalgonda, Telangana, 508001, India",LOCALITY_PROXY
+Telangana,TG6,RTA Mahaboobnagar,16.3620587,78.0326035,"towrds kotakota -mahaboobnagar, Nagavaram Thanda, Nagavaram, Wanaparthy mandal, Wanaparthy, Telangana, 509103, India",LOCALITY_PROXY
+Telangana,TG7,RTA Rangareddy,16.9344152,77.7788338,"Rangareddy Palle, Gandeed mandal, Mahabubnagar, Telangana, 509337, India",LOCALITY_PROXY
+Telangana,TG8,RTA Medchal,17.6339929,78.4843146,"Medchal, Medchal mandal, Medchal–Malkajgiri, Telangana, 501401, India",LOCALITY_PROXY
+Telangana,TG9,RTA-Hyderabad-CZ,,,,NOT_FOUND
+Tripura,TR1,West Tripura JTC,,,,NOT_FOUND
+Tripura,TR2,Unakoti DTO,24.1909849,92.0460483,"Unakoti, Tripura, India",LOCALITY_PROXY
+Tripura,TR3,Gomati DTO,23.4987407,91.2999111,"Gomati, Tripura, India",LOCALITY_PROXY
+Tripura,TR4,Dhalai DTO,23.8253158,91.9732227,"Dhalai, Tripura, India",LOCALITY_PROXY
+Tripura,TR5,North Tripura DTO,24.0921476,92.2451214,"North Tripura, Tripura, India",LOCALITY_PROXY
+Tripura,TR6,Khowai DTO,23.9563913,91.642107,"Khowai, Tripura, India",LOCALITY_PROXY
+Tripura,TR7,Sepahijala DTO,23.6658005,91.3200275,"Sepahijala Wildlife Sanctuary, Bishalgarh, Sipahijala, Tripura, 799102, India",LOCALITY_PROXY
+Tripura,TR8,South Tripura DTO,23.1708278,91.638817,"South Tripura, Tripura, India",LOCALITY_PROXY
+Ut Of Dnh And Dd,DD1,Silvassa,20.2736768,73.0045787,"Silvassa, Nagar Haveli, Dadra and Nagar Haveli, Dadra and Nagar Haveli and Daman and Diu, 396230, India",LOCALITY_PROXY
+Ut Of Dnh And Dd,DD2,Diu,20.7137783,70.9853635,"Diu, Dadra and Nagar Haveli and Daman and Diu, 362540, India",LOCALITY_PROXY
+Ut Of Dnh And Dd,DD3,Daman,20.4169701,72.833173,"Daman, Dadra and Nagar Haveli and Daman and Diu, 396210, India",LOCALITY_PROXY
+Uttar Pradesh,UP11,Saharanpur RTO,29.9856799,77.5040646,"Saharanpur, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP12,Muzaffarnagar,29.4496979,77.7429333,"Muzaffarnagar, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP13,Bulandshahar,28.5242541,77.5995188,"Exit 7 Bulandshahar, Delhi Eastern Peripheral Expressway, Beel Akbarpur, Dadri, Gautam Buddha Nagar, Uttar Pradesh, 201314, India",LOCALITY_PROXY
+Uttar Pradesh,UP14,Ghaziabad,28.7749966,77.4586967,"Ghaziabad, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP15,Meerut RTO,29.0018557,77.7679671,"Meerut, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP16,Noida,28.5706333,77.3272147,"Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP17,Baghpat,29.0374779,77.3062737,"Baghpat, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP19,Shamli ARTO,,,,NOT_FOUND
+Uttar Pradesh,UP20,Bijnor,29.4074203,78.4821406,"Bijnor, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP21,Moradabad,28.8796553,78.8095335,"Moradabad, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP22,ARTO Office Rampur,,,,NOT_FOUND
+Uttar Pradesh,UP23,Jpnagar,,,,NOT_FOUND
+Uttar Pradesh,UP24,Badaun,28.0649367,79.043832,"Badaun, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP25,Bareilly,28.4582345,79.4047452,"Bareilly, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP26,Pilibhit,28.4947158,80.1076122,"Pilibhit, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP27,Sahjahanpur,28.8383316,77.618761,"Sahjahanpur, Modinagar, Ghaziabad, Uttar Pradesh, 201204, India",LOCALITY_PROXY
+Uttar Pradesh,UP30,Hardoi,27.3369978,80.0998232,"Hardoi, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP31,Lakhimpur Kheri,28.1834229,80.7131272,"Lakhimpur Kheri, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP32,Transport Nagar RTO Lucknow (Up32),26.7785769,80.8905056,"Transport Nagar, Vikram Nagar, Lucknow, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP321,Trans Gomti ARTO Lucknow (Up321),,,,NOT_FOUND
+Uttar Pradesh,UP33,Raibareilly,,,,NOT_FOUND
+Uttar Pradesh,UP34,Sitapur,27.5026748,80.8335139,"Sitapur, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP35,Unnao,26.5673264,80.6198193,"Unnao, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP36,Amethi ARTO,,,,NOT_FOUND
+Uttar Pradesh,UP37,Hapur,28.7166767,77.890433,"Hapur, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP38,Sambhal ARTO,,,,NOT_FOUND
+Uttar Pradesh,UP40,Bahraich,27.7343823,81.47654,"Bahraich, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP41,Barabanki ARTO,,,,NOT_FOUND
+Uttar Pradesh,UP42,Ayodhya RTO,26.7990707,82.2052321,"Ayodhya, Faizabad, Ayodhya, Uttar Pradesh, 224123, India",LOCALITY_PROXY
+Uttar Pradesh,UP43,Gonda,27.1103723,81.9238906,"Gonda, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP44,Sultanpur,26.2604732,82.2380532,"Sultanpur, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP45,Akbarpur(Ambedkar Nagar),26.4200687,82.5382541,"Akbarpur, Ambedkar Nagar, Uttar Pradesh, 224122, India",LOCALITY_PROXY
+Uttar Pradesh,UP46,Shravasti,27.5083429,82.0263569,"Sravasti, Ikauna, Sharavasti, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP47,Balrampur,27.4476988,82.3956245,"Balrampur, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP50,Azamgarh RTO,26.023639,83.0293105,"Azamgarh, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP51,Basti RTO,26.8387083,82.5350919,"Basti, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP52,Deoria,26.4239911,83.7638578,"Deoria, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP53,Gorakhpur RTO,26.6677977,83.3642334,"Gorakhpur, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP54,Mau,26.0390905,83.4985846,"Mau, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP55,Siddharth Nagar(Naugarh),27.27547,83.0880597,"Siddharth Nagar, NH730, Naugarh, Siddharthnagar, Uttar Pradesh, 272203, India",LOCALITY_PROXY
+Uttar Pradesh,UP56,Maharajganj,26.4710847,81.1807046,"Maharajganj, Raebareli, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP57,Padrauna(Kushi Nagar),,,,NOT_FOUND
+Uttar Pradesh,UP58,Sant Kabir Nagar,26.755082,83.0398545,"Sant Kabir Nagar, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP60,Ballia,25.8749595,84.1210329,"Ballia, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP61,Ghazipur,25.6034863,83.5075888,"Ghazipur, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP62,Jaunpur,25.7967065,82.4888992,"Jaunpur, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP63,Mirzapur RTO,24.9316896,82.6280163,"Mirzapur, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP64,Sonbhadra,24.4148159,83.0637517,"Sonbhadra, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP65,Varanasi RTO,25.3356491,83.0076292,"Varanasi, Sadar, Varanasi, Uttar Pradesh, 221001, India",LOCALITY_PROXY
+Uttar Pradesh,UP66,Bhadohi(Sant Ravidas Nagar),25.3627897,82.6846939,"Union Bank Of India Kandhiya Phatak, Dhanapur Road, KANDHIYA, Bhadohi, Sant Ravidas Nagar, Uttar Pradesh, 221201, India",LOCALITY_PROXY
+Uttar Pradesh,UP67,Chandauli,25.125695,83.2494601,"Chandauli, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP70,Prayagraj RTO,25.4381302,81.8338005,"Prayagraj, Allahabad, Prayagraj, Uttar Pradesh, 211001, India",LOCALITY_PROXY
+Uttar Pradesh,UP71,Fathehpur,,,,NOT_FOUND
+Uttar Pradesh,UP72,Pratapgarh,25.75,81.75,"Pratapgarh, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP73,Kaushambi,25.5342456,81.4493567,"Kaushambi, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP74,Kannauj,26.9986675,79.6927946,"Kannauj, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP75,Etawah,26.7155629,79.0917098,"Etawah, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP76,Farrukhabad,27.4362003,79.4894778,"Farrukhabad, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP77,Kanpur Dehat,26.4585639,79.8548052,"Kanpur Dehat, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP78,Kanpur Nagar,26.4410107,80.2652803,"Kanpur Nagar, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP79,Auraiya,26.6558215,79.5160757,"Auraiya, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP80,Agra RTO,27.1752554,78.0098161,"Agra, Uttar Pradesh, 280001, India",LOCALITY_PROXY
+Uttar Pradesh,UP81,Aligarh RTO,27.8761073,78.1358153,"Aligarh, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP82,Etah,27.5550357,78.5992221,"Etah, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP83,Ferozabad,,,,NOT_FOUND
+Uttar Pradesh,UP84,Mainpuri,27.2093072,79.0625369,"Mainpuri, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP85,Mathura,27.4955539,77.6855554,"Mathura, Uttar Pradesh, 281001, India",LOCALITY_PROXY
+Uttar Pradesh,UP86,Hathras,27.5724324,78.1116209,"Hathras, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP87,Kasganj(Kashi Ram Nagar),,,,NOT_FOUND
+Uttar Pradesh,UP90,Bandarto,,,,NOT_FOUND
+Uttar Pradesh,UP91,Hamirpur(Up),25.75,80.0,"Hamirpur, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP92,Orai,25.9359555,79.4243277,"Orai, Jalaun, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP93,Jhansirto,,,,NOT_FOUND
+Uttar Pradesh,UP94,Lalitpur,24.6999688,78.51862,"Lalitpur, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP95,Mahoba,25.3615938,79.706011,"Mahoba, Uttar Pradesh, India",LOCALITY_PROXY
+Uttar Pradesh,UP96,Chitrakoot,25.217139,81.1045927,"Chitrakoot, Uttar Pradesh, India",LOCALITY_PROXY
+Uttarakhand,UK1,Almora RTO,29.702651,79.4326318,"Almora, Uttarakhand, India",LOCALITY_PROXY
+Uttarakhand,UK10,Uttarkashi ARTO,,,,NOT_FOUND
+Uttarakhand,UK11,Karanprayag ARTO,,,,NOT_FOUND
+Uttarakhand,UK12,Pauri RTO,30.0652314,78.7315716,"Pauri, Pauri Garhwal, Uttarakhand, India",LOCALITY_PROXY
+Uttarakhand,UK13,Rudraprayag ARTO,,,,NOT_FOUND
+Uttarakhand,UK14,Rishikesh ARTO,,,,NOT_FOUND
+Uttarakhand,UK15,Kotdwar ARTO,,,,NOT_FOUND
+Uttarakhand,UK16,Vikas Nagar ARTO,,,,NOT_FOUND
+Uttarakhand,UK17,Roorkee ARTO,,,,NOT_FOUND
+Uttarakhand,UK18,Kashipur ARTO,,,,NOT_FOUND
+Uttarakhand,UK19,Ramnagar ARTO,,,,NOT_FOUND
+Uttarakhand,UK2,Bageshwar ARTO,,,,NOT_FOUND
+Uttarakhand,UK20,Ranikhet ARTO,,,,NOT_FOUND
+Uttarakhand,UK3,Tanakpur ARTO,,,,NOT_FOUND
+Uttarakhand,UK4,Haldwani RTO,29.2144809,79.5279012,"Haldwani, Nainital, Uttarakhand, India",LOCALITY_PROXY
+Uttarakhand,UK5,Pithoragarh ARTO,,,,NOT_FOUND
+Uttarakhand,UK6,Udham Singh Nagar ARTO,,,,NOT_FOUND
+Uttarakhand,UK7,Dehradun RTO,30.3255646,78.0436813,"Dehradun, Uttarakhand, 248001, India",LOCALITY_PROXY
+Uttarakhand,UK8,Haridwar ARTO,29.9744142,78.0672614,"Regional Transport Office, Haridwar, Kirby Building Systems, Integrated Industrial Estate, Haridwār, Hardwar, Haridwar, Uttarakhand, 249403, India",LOCALITY_PROXY
+Uttarakhand,UK9,Tehri ARTO,,,,NOT_FOUND
+West Bengal,WB1,PVD Kolkata,,,,NOT_FOUND
+West Bengal,WB11,Howrah RTO,22.5736296,88.3251045,"Haora, Howrah, West Bengal, India",LOCALITY_PROXY
+West Bengal,WB13,Uluberia ARTO,,,,NOT_FOUND
+West Bengal,WB15,Hooghly RTO,22.9099402,88.0120825,"Hooghly, West Bengal, India",LOCALITY_PROXY
+West Bengal,WB17,Srirampur ARTO,,,,NOT_FOUND
+West Bengal,WB18,Arambag ARTO,,,,NOT_FOUND
+West Bengal,WB19,Alipore RTO,22.5264928,88.3323692,"Alipore, Kolkata, Greater Kolkata, Kolkata, West Bengal, 700027, India",LOCALITY_PROXY
+West Bengal,WB21,Basirhat ARTO,,,,NOT_FOUND
+West Bengal,WB23,Barrackpore ARTO,,,,NOT_FOUND
+West Bengal,WB25,Barasat RTO,22.7191072,88.4826229,"Barasat, Barasat - I, North 24 Parganas, West Bengal, 700124, India",LOCALITY_PROXY
+West Bengal,WB27,Bangaon ARTO,,,,NOT_FOUND
+West Bengal,WB29,Tamluk RTO,22.2896984,87.9255933,"Tamluk, Purba Medinipur, West Bengal, 721636, India",LOCALITY_PROXY
+West Bengal,WB31,Contai ARTO,,,,NOT_FOUND
+West Bengal,WB32,Haldia ARTO,,,,NOT_FOUND
+West Bengal,WB33,Paschim Midnapore RTO,22.4256204,87.3196353,"Central Bank Of India, Keranitola-KshudiramStatue-PachhurChawk, Medinipur, Midnapore, Paschim Medinipur, West Bengal, 721101, India",LOCALITY_PROXY
+West Bengal,WB35,Kharagpur ARTO,,,,NOT_FOUND
+West Bengal,WB37,Paschim Burdwan RTO,23.3663411,88.0225106,"Primary Health Centre, Paschim Mamudpur, SH8, Neragohalia, Manteswar, Purba Bardhaman, West Bengal, 713125, India",LOCALITY_PROXY
+West Bengal,WB39,Durgapore ARTO,,,,NOT_FOUND
+West Bengal,WB41,Purba Burdwan RTO,23.2632266,87.8355782,"Bank of India, Grand Trunk Road, Indraprastha, Nazrul Pally, Bardhaman, Burdwan - I, Purba Bardhaman, West Bengal, 713104, India",LOCALITY_PROXY
+West Bengal,WB43,Kalna ARTO,,,,NOT_FOUND
+West Bengal,WB45,Rampurhat ARTO,,,,NOT_FOUND
+West Bengal,WB47,Bolpur ARTO,,,,NOT_FOUND
+West Bengal,WB49,Jhargram RTO,22.4538505,86.9949477,"Jhārgrām, Jhargram, West Bengal, 721507, India",LOCALITY_PROXY
+West Bengal,WB5,Kasba ARTO,,,,NOT_FOUND
+West Bengal,WB50,Ghatal ARTO,,,,NOT_FOUND
+West Bengal,WB51,Nadia RTO,23.4847374,88.5567067,"Nadia, West Bengal, India",LOCALITY_PROXY
+West Bengal,WB52,Tehatta ARTO,,,,NOT_FOUND
+West Bengal,WB53,Birbhum RTO,24.0621532,87.6982823,"Birbhum, West Bengal, India",LOCALITY_PROXY
+West Bengal,WB55,Purulia RTO,23.2020967,86.3228988,"Purulia, West Bengal, India",LOCALITY_PROXY
+West Bengal,WB57,Murshidabad RTO,24.1745993,88.2721335,"Murshidabad, Murshidabad Jiaganj, Murshidabad, West Bengal, 742149, India",LOCALITY_PROXY
+West Bengal,WB59,Uttar Dinajpur RTO,25.8721428,87.961986,"Uttar Dinajpur, West Bengal, India",LOCALITY_PROXY
+West Bengal,WB61,Dakshin Dinajpur RTO,25.385807,88.5063362,"Dakshin Dinajpur, West Bengal, India",LOCALITY_PROXY
+West Bengal,WB63,Coochbehar RTO,26.340623,89.4812163,"Coochbehar Industrial Park Phase-I, Railway Colony, Cooch Behar - II, Cooch Behar, West Bengal, India",LOCALITY_PROXY
+West Bengal,WB65,Malda RTO,25.0057449,88.1398483,"Malda, English Bazar, Maldah, West Bengal, 732101, India",LOCALITY_PROXY
+West Bengal,WB67,Bankura RTO,23.132377,87.2081925,"Bankura, West Bengal, India",LOCALITY_PROXY
+West Bengal,WB69,Alipurduar RTO,26.4851573,89.5246926,"Alipurduar, Alipurduar - I, Alipurduar, West Bengal, 736121, India",LOCALITY_PROXY
+West Bengal,WB7,Saltlake ARTO,,,,NOT_FOUND
+West Bengal,WB71,Jalpaiguri RTO,26.6262805,88.7334485,"Jalpaiguri, West Bengal, India",LOCALITY_PROXY
+West Bengal,WB73,Siliguri ARTO,,,,NOT_FOUND
+West Bengal,WB75,Katwa ARTO,,,,NOT_FOUND
+West Bengal,WB76,Darjeeling RTO,27.0377554,88.263176,"Darjeeling, Darjeeling Pulbazar, Darjeeling, West Bengal, 734101, India",LOCALITY_PROXY
+West Bengal,WB78,Kalimpong RTO,27.0702869,88.4723676,"Kalimpong, Kalimpong -I, Kalimpong, West Bengal, 734316, India",LOCALITY_PROXY
+West Bengal,WB80,Manbazar,23.0598701,86.6607278,"Manbazar, Manbazar - I, Purulia, West Bengal, 723131, India",LOCALITY_PROXY
+West Bengal,WB81,Raghunathpur ARTO,,,,NOT_FOUND
+West Bengal,WB83,Chanchol ARTO,,,,NOT_FOUND
+West Bengal,WB85,Mathabhanga ARTO,,,,NOT_FOUND
+West Bengal,WB87,Bishnupur ARTO,,,,NOT_FOUND
+West Bengal,WB89,Kalyani ARTO,,,,NOT_FOUND
+West Bengal,WB9,Behala ARTO,,,,NOT_FOUND
+West Bengal,WB91,Islampur ARTO,,,,NOT_FOUND
+West Bengal,WB93,Jangipur ARTO,24.4727719,88.0619053,"Jangipur treasury and ARTO Jangipur, Radharani sarani, Raghunathganj, Raghunathganj - II, Murshidabad, West Bengal, 742225, India",LOCALITY_PROXY
+West Bengal,WB95,Baruipur ARTO,,,,NOT_FOUND
+West Bengal,WB97,Diamond Harbour ARTO,,,,NOT_FOUND
+West Bengal,WB99,Kandi,23.957862,88.0422449,"Kandi, Murshidabad, West Bengal, 742137, India",LOCALITY_PROXY

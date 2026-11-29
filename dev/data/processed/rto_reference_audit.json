@@ -1,0 +1,20 @@
+{
+    "source_file": "D:\\dev\\data\\raw\\vehicle-registrations-by-fuel-type.csv",
+    "source_rows": 563642,
+    "selected_ev_rows": 97340,
+    "rows_missing_rto_code": 76,
+    "unique_rto_records": 1378,
+    "latest_reporting_date": "2026-09-30",
+    "columns": [
+        "State",
+        "RTO_Code",
+        "RTO_Name",
+        "Electric_BOV_Registrations",
+        "Pure_EV_Registrations",
+        "Total_EV_Registrations",
+        "Latest_Month_EV_Registrations",
+        "RTO_Latitude",
+        "RTO_Longitude"
+    ],
+    "output_file": "D:\\dev\\data\\processed\\rto_reference.csv"
+}
